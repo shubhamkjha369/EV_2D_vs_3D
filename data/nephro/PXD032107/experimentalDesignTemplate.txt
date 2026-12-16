@@ -1,0 +1,25 @@
+Name	Fraction	Experiment	PTM
+211109_sh_ML_0007_1		tnfa_cells_24h_rep1	
+211109_sh_ML_0007_2		tnfa_cells_24h_rep2	
+211109_sh_ML_0007_3		tnfa_cells_24h_rep3	
+211109_sh_ML_0007_4		tnfa_cells_24h_rep4	
+211109_sh_ML_0007_5		tnfa_cells_24h_rep5	
+211109_sh_ML_0007_6		tnfa_cells_24h_rep6	
+211109_sh_ML_0007_7		vc_cells_24h_rep1	
+211109_sh_ML_0007_8		vc_cells_24h_rep2	
+211109_sh_ML_0007_9		vc_cells_24h_rep3	
+211109_sh_ML_0007_10		vc_cells_24h_rep4	
+211109_sh_ML_0007_11		vc_cells_24h_rep5	
+211109_sh_ML_0007_12		vc_cells_24h_rep6	
+211109_sh_ML_0007_13		tnfa_cells_48h_rep1	
+211109_sh_ML_0007_14		tnfa_cells_48h_rep2	
+211109_sh_ML_0007_15		tnfa_cells_48h_rep3	
+211109_sh_ML_0007_16		tnfa_cells_48h_rep4	
+211109_sh_ML_0007_17		tnfa_cells_48h_rep5	
+211109_sh_ML_0007_18		tnfa_cells_48h_rep6	
+211109_sh_ML_0007_19		vc_cells_48h_rep1	
+211109_sh_ML_0007_20		vc_cells_48h_rep2	
+211109_sh_ML_0007_21		vc_cells_48h_rep3	
+211109_sh_ML_0007_22		vc_cells_48h_rep4	
+211109_sh_ML_0007_23		vc_cells_48h_rep5	
+211109_sh_ML_0007_24		vc_cells_48h_rep6	
