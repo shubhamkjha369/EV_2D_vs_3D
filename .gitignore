@@ -6,8 +6,6 @@
 !notebooks/Human_AKI_EV_EDA_Missingness_Joining_Concordance.ipynb
 !config/
 !config/analysis_config.json
-!src/
-!src/build_all_notebooks.py
 !data/
 !data/*/
 !data/*/*/
