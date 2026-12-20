@@ -49,14 +49,12 @@
 !data/nephro/PXD082954/FUS-220126.xlsx
 !data/nephro/PXD082954/PXD082954_community_annotated.sdrf.tsv
 
-# New standalone notebooks & core dataset summary docs
+# New standalone notebooks
 !notebooks/KPMP_Atlas_Basic_EDA.ipynb
 !notebooks/KPMP_Only_MultiOmics_Concordance.ipynb
 !notebooks/KPMP_EV_Organoid_Signature_Pathway_Concordance.ipynb
 !notebooks/GSE215254_2D_vs_3D_RPTEC_TERT1_EDA_DE_Pathways.ipynb
 !notebooks/GSE215254_2D_vs_3D_vs_Human_AKI_Benchmark.ipynb
-!Selected_Core_Datasets_Summary.md
-!Selected_Core_Datasets_Summary.docx
 
 # New compact GEO datasets (GSE215254 & GSE347117)
 !data/geo/GSE215254/GSE215254_423_DESEQ.xlsx
