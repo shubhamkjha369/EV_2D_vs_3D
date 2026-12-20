@@ -1,38 +1,30 @@
-# Human AKI & Kidney EV Multi-Dataset EDA (2D vs. 3D Models)
+# Human AKI & Kidney EV Analysis (2D vs. 3D Models)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shubhamkjha369/EV_2D_vs_3D/blob/main/notebooks/Human_AKI_EV_EDA_Missingness_Joining_Concordance.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shubhamkjha369/EV_2D_vs_3D/blob/main/notebooks/GSE215254_2D_vs_3D_vs_Human_AKI_Benchmark.ipynb)
 
-Unified, self-contained EDA, missingness/MNAR diagnostics, dataset joining feasibility, and cross-dataset concordance across **17 human (*Homo sapiens*) datasets** covering kidney organoids, secretome, tubular EVs, urinary EVs, and human AKI/CKD kidney biopsies.
+Analysis repository for evaluating controlled 2D vs. 3D human kidney models, EV-modulated tubuloids, and human *in vivo* AKI references.
 
-- **Direct Google Colab Link:** https://colab.research.google.com/github/shubhamkjha369/EV_2D_vs_3D/blob/main/notebooks/Human_AKI_EV_EDA_Missingness_Joining_Concordance.ipynb
-- **Notebook:** [`notebooks/Human_AKI_EV_EDA_Missingness_Joining_Concordance.ipynb`](notebooks/Human_AKI_EV_EDA_Missingness_Joining_Concordance.ipynb)
-- **Configuration:** [`config/analysis_config.json`](config/analysis_config.json)
+## Main Selected Datasets (`6` Core *Homo sapiens* Cohorts)
 
-## Present Datasets (`17` *Homo sapiens* Cohorts)
+| Dataset | Model / Role | Modality & Size | Access Link | Local Path |
+| :--- | :--- | :--- | :--- | :--- |
+| **GSE215254** | Controlled 2D vs. 3D proximal tubule (`RPTEC-TERT1`, cisplatin/cadmium) | Bulk RNA-seq (`GPL15433`), `44` samples | [GEO GSE215254](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE215254) | [`data/geo/GSE215254`](data/geo/GSE215254) |
+| **PXD040812** | 3D kidney organoids (TNFα inflammatory injury) | DIA proteomics, `36` samples (`10,163` proteins) | [PRIDE PXD040812](https://www.ebi.ac.uk/pride/archive/projects/PXD040812) | [`data/nephro/PXD040812`](data/nephro/PXD040812) |
+| **KPMP** | Human *in vivo* AKI & reference tissue/biofluid atlas | Open-access clinical (`973` participants: `118` AKI / `129` HRT), regional proteomics v2 (`KPMP_RP_TI`: `13` AKI vs `10` HRT), SomaScan 7k, MSD urine | [KPMP Atlas](https://atlas.kpmp.org/repository/) | [`data/KPMP`](data/KPMP) *(large files cataloged in [`kpmp_download_manifest.json`](data/KPMP/kpmp_download_manifest.json))* |
+| **GSE139061** | Human *in vivo* native kidney biopsies (AKI anchor) | Bulk RNA-seq (`GPL20301`), `48` samples (`39` AKI vs `9` reference) | [GEO GSE139061](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139061) | [`data/geo/GSE139061`](data/geo/GSE139061) |
+| **GSE347117** | Sepsis-related tubular stimulus (WT `HK-2`, LPS vs. vehicle) | Bulk RNA-seq (`GPL24676`), `20` samples (`10` LPS vs `10` control) | [GEO GSE347117](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE347117) | [`data/geo/GSE347117`](data/geo/GSE347117) |
+| **PXD027142** | 3D tubuloids + renal cell-derived EVs (supporting EV context) | DDA proteomics, `12` samples (`CTRL: 4`, `EV: 4`, `OAT1: 4`; `2,912` proteins) | [PRIDE PXD027142](https://www.ebi.ac.uk/pride/archive/projects/PXD027142) | [`data/nephro/PXD027142`](data/nephro/PXD027142) |
 
-| Dataset | Compartment / Role | Repository Link | Local Data Folder |
-| :--- | :--- | :--- | :--- |
-| **PXD040812** | Whole Kidney Organoid Proteomics | [PRIDE PXD040812](https://www.ebi.ac.uk/pride/archive/projects/PXD040812) | [`data/nephro/PXD040812`](data/nephro/PXD040812) |
-| **PXD029718** | Whole Organoid Cell Proteomics | [PRIDE PXD029718](https://www.ebi.ac.uk/pride/archive/projects/PXD029718) | [`data/nephro/PXD029718`](data/nephro/PXD029718) |
-| **PXD029696** | Secretome / Supernatant Proteomics | [PRIDE PXD029696](https://www.ebi.ac.uk/pride/archive/projects/PXD029696) | [`data/nephro/PXD029696`](data/nephro/PXD029696) |
-| **PXD027142** | Tubuloid & EV Proteomics | [PRIDE PXD027142](https://www.ebi.ac.uk/pride/archive/projects/PXD027142) | [`data/nephro/PXD027142`](data/nephro/PXD027142) |
-| **PXD025838** | Whole Kidney Organoid Proteomics (Baseline) | [PRIDE PXD025838](https://www.ebi.ac.uk/pride/archive/projects/PXD025838) | [`data/nephro/PXD025838`](data/nephro/PXD025838) |
-| **PXD057360** | Whole Kidney Organoid Proteomics (Extended Culture) | [PRIDE PXD057360](https://www.ebi.ac.uk/pride/archive/projects/PXD057360) | [`data/nephro/PXD057360`](data/nephro/PXD057360) |
-| **PXD032107** | Podocyte Proteomics | [PRIDE PXD032107](https://www.ebi.ac.uk/pride/archive/projects/PXD032107) | [`data/nephro/PXD032107`](data/nephro/PXD032107) |
-| **PXD082954** | Isolated EV Proteomics | [PRIDE PXD082954](https://www.ebi.ac.uk/pride/archive/projects/PXD082954) | [`data/nephro/PXD082954`](data/nephro/PXD082954) |
-| **PXD065380** | Isolated EV Proteomics (Urinary) | [PRIDE PXD065380](https://www.ebi.ac.uk/pride/archive/projects/PXD065380) | [`data/nephro/PXD065380`](data/nephro/PXD065380) |
-| **GSE139061** | Human Kidney Biopsy Concordance (AKI) | [GEO GSE139061](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139061) | [`data/geo/GSE139061`](data/geo/GSE139061) |
-| **GSE30718** | Human Kidney Biopsy Concordance (AKI) | [GEO GSE30718](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30718) | [`data/geo/GSE30718`](data/geo/GSE30718) |
-| **GSE104948** | Human Kidney Biopsy Secondary Comparison (ERCB Glomerular CKD) | [GEO GSE104948](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104948) | [`data/geo/GSE104948`](data/geo/GSE104948) |
-| **GSE104954** | Human Kidney Biopsy Secondary Comparison (ERCB Tubulointerstitial CKD) | [GEO GSE104954](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104954) | [`data/geo/GSE104954`](data/geo/GSE104954) |
-| **GSE278562** | Kidney Organoid Transcriptomics (Hypoxia / Maladaptive Repair) | [GEO GSE278562](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE278562) | [`data/geo/GSE278562`](data/geo/GSE278562) |
-| **GSE336733** | Kidney Tubuloid Transcriptomics | [GEO GSE336733](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE336733) | [`data/geo/GSE336733`](data/geo/GSE336733) |
-| **GSE312980** | 2D vs 3D Kidney Organoid scRNA-seq | [GEO GSE312980](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE312980) | [`data/geo/GSE312980`](data/geo/GSE312980) |
-| **GSE197272** | Clinical Urinary EV Biomarker Validation (miRNA-seq) | [GEO GSE197272](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE197272) | [`data/geo/GSE197272`](data/geo/GSE197272) |
+*Note: Open-access KPMP and `GSE139061` do not provide explicit sepsis-AKI labels, and no replicated open-access 2D vs. 3D isolated kidney EV omics dataset is currently available.*
+
+## Core Notebooks
+
+- [`notebooks/GSE215254_2D_vs_3D_RPTEC_TERT1_EDA_DE_Pathways.ipynb`](notebooks/GSE215254_2D_vs_3D_RPTEC_TERT1_EDA_DE_Pathways.ipynb) — `GSE215254` 2D vs. 3D EDA, differential expression, and pathway analysis
+- [`notebooks/GSE215254_2D_vs_3D_vs_Human_AKI_Benchmark.ipynb`](notebooks/GSE215254_2D_vs_3D_vs_Human_AKI_Benchmark.ipynb) — `GSE215254` benchmarked against `GSE139061`, `KPMP_RP_TI`, `KPMP_SomaUrine2023`, and `GSE347117`
+- [`notebooks/KPMP_Atlas_Basic_EDA.ipynb`](notebooks/KPMP_Atlas_Basic_EDA.ipynb) — KPMP open-access atlas EDA
+- [`notebooks/KPMP_Only_MultiOmics_Concordance.ipynb`](notebooks/KPMP_Only_MultiOmics_Concordance.ipynb) — KPMP-only cross-omics concordance
 
 ## Re-running in Google Colab
-
-Opening via the Colab badge loads the pre-executed notebook with all embedded tables and plots. To re-execute all cells in Colab against the repository datasets:
 
 ```bash
 !git lfs install
