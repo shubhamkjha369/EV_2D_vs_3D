@@ -48,3 +48,34 @@
 !data/nephro/PXD065380/3M_RIPA_low-1.9sec_4ul_2045.tsv
 !data/nephro/PXD082954/FUS-220126.xlsx
 !data/nephro/PXD082954/PXD082954_community_annotated.sdrf.tsv
+
+# New standalone notebooks & core dataset summary docs
+!notebooks/KPMP_Atlas_Basic_EDA.ipynb
+!notebooks/KPMP_Only_MultiOmics_Concordance.ipynb
+!notebooks/KPMP_EV_Organoid_Signature_Pathway_Concordance.ipynb
+!notebooks/GSE215254_2D_vs_3D_RPTEC_TERT1_EDA_DE_Pathways.ipynb
+!notebooks/GSE215254_2D_vs_3D_vs_Human_AKI_Benchmark.ipynb
+!Selected_Core_Datasets_Summary.md
+!Selected_Core_Datasets_Summary.docx
+
+# New compact GEO datasets (GSE215254 & GSE347117)
+!data/geo/GSE215254/GSE215254_423_DESEQ.xlsx
+!data/geo/GSE215254/GSE215254_series_matrix.txt.gz
+!data/geo/GSE215254/download_manifest.json
+!data/geo/GSE347117/GSE347117_count_matrix.csv.gz
+!data/geo/GSE347117/GSE347117_series_matrix.txt.gz
+!data/geo/GSE347117/download_manifest.json
+
+# Compact KPMP core metadata, gene sets, and unzipped regional proteomics v2
+# (Large KPMP archives >50 MiB remain local-only and are cataloged in kpmp_download_manifest.json)
+!data/KPMP/kpmp_download_manifest.json
+!data/KPMP/clinical/247f75dc-2d5d-4716-bf0a-611428175d82_20260930_OpenAccessClinicalData.csv
+!data/KPMP/pathology/06f24766-f09c-4dea-a858-53b14965a562_KPMP TIV Descriptor Scores 10.12.2026.xlsx
+!data/KPMP/gene_sets/GO_BP__GO_Biological_Process_2026.json
+!data/KPMP/gene_sets/Hallmark__MSigDB_Hallmark_2020.json
+!data/KPMP/gene_sets/KEGG__KEGG_2021_Human.json
+!data/KPMP/gene_sets/Reactome__Reactome_Pathways_2024.json
+!data/KPMP/regional_proteomics/fa31f3e8-1e84-40cc-b0ec-828ad6a19d1b_regional_proteomics_aggregated_data_v2/
+!data/KPMP/regional_proteomics/fa31f3e8-1e84-40cc-b0ec-828ad6a19d1b_regional_proteomics_aggregated_data_v2/DataLake_DEPs.txt
+!data/KPMP/regional_proteomics/fa31f3e8-1e84-40cc-b0ec-828ad6a19d1b_regional_proteomics_aggregated_data_v2/DataLake_metadata.txt
+!data/KPMP/regional_proteomics/fa31f3e8-1e84-40cc-b0ec-828ad6a19d1b_regional_proteomics_aggregated_data_v2/DataLake_spectralCounts.txt
