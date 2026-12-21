@@ -8,10 +8,10 @@
   },
   "analysis": {
     "fdr_threshold": 0.05,
-    "pca_max_missingness": 0.30,
+    "pca_max_missingness": 0.3,
     "pca_n_components": 3,
     "log2_pseudocount": 1.0,
-    "nsaf_pseudocount": 1e-6,
+    "nsaf_pseudocount": 1e-06,
     "min_group_replicates_for_de": 2,
     "min_shared_datasets_for_corr": 4,
     "kg_top_de_features": 40,
@@ -33,27 +33,175 @@
     "scatter_pad": 0.5,
     "mnar_rho_threshold": -0.1,
     "joining_groups": [
-      {"name": "Intracellular 3D Organoids (PXD040812 + PXD029718)", "datasets": ["PXD040812", "PXD029718"], "id_space": "gene_symbol", "compartment_scope": "Within-Compartment (Organoid Cells)"},
-      {"name": "Intracellular 3D Organoids 3-way (+ PXD025838)", "datasets": ["PXD040812", "PXD029718", "PXD025838"], "id_space": "gene_symbol", "compartment_scope": "Within-Compartment (Organoid Cells)"},
-      {"name": "TNFa Organoid & Podocyte MaxQuant LFQ", "datasets": ["PXD029718", "PXD032107"], "id_space": "gene_symbol", "compartment_scope": "Within-Compartment (Renal Epithelial Cells)"},
-      {"name": "4-Way Human Intracellular Renal Proteomics", "datasets": ["PXD040812", "PXD029718", "PXD025838", "PXD032107"], "id_space": "gene_symbol", "compartment_scope": "Within-Compartment (Renal Cells)"},
-      {"name": "5-Way Intracellular + Tubuloid Proteomics", "datasets": ["PXD040812", "PXD029718", "PXD025838", "PXD032107", "PXD027142"], "id_space": "gene_symbol", "compartment_scope": "Mixed Renal Epithelial / Tubuloid"},
-      {"name": "Paired Organoid Cell + Secretome", "datasets": ["PXD029718", "PXD029696"], "id_space": "gene_symbol", "compartment_scope": "Cross-Compartment (Cell vs Secretome)"},
-      {"name": "Tubular EVs + Clinical Urinary EVs", "datasets": ["PXD027142", "PXD082954", "PXD065380"], "id_space": "gene_symbol", "compartment_scope": "Cross-Compartment (Tubular EV + uEV)"},
-      {"name": "Organoid Secretome + Tubular EV + uEV", "datasets": ["PXD029696", "PXD027142", "PXD082954", "PXD065380"], "id_space": "gene_symbol", "compartment_scope": "Cross-Compartment (Secretome + EV)"},
-      {"name": "All 8 Sample-Matrix Human Proteomics", "datasets": ["PXD040812", "PXD029718", "PXD029696", "PXD027142", "PXD025838", "PXD032107", "PXD082954", "PXD065380"], "id_space": "gene_symbol", "compartment_scope": "All Proteomics"},
-      {"name": "Human CKD Biopsy Cohorts (ERCB)", "datasets": ["GSE104948", "GSE104954"], "id_space": "probe_id", "compartment_scope": "Within-Compartment (ERCB CKD Biopsies)"},
-      {"name": "Human AKI Biopsy + Organoid Hypoxia RNA-seq", "datasets": ["GSE139061", "GSE278562"], "id_space": "gene_symbol", "compartment_scope": "Cross-Model Transcriptomics (AKI + Hypoxia)"}
+      {
+        "name": "Intracellular 3D Organoids (PXD040812 + PXD029718)",
+        "datasets": [
+          "PXD040812",
+          "PXD029718"
+        ],
+        "id_space": "gene_symbol",
+        "compartment_scope": "Within-Compartment (Organoid Cells)"
+      },
+      {
+        "name": "Intracellular 3D Organoids 3-way (+ PXD025838)",
+        "datasets": [
+          "PXD040812",
+          "PXD029718",
+          "PXD025838"
+        ],
+        "id_space": "gene_symbol",
+        "compartment_scope": "Within-Compartment (Organoid Cells)"
+      },
+      {
+        "name": "TNFa Organoid & Podocyte MaxQuant LFQ",
+        "datasets": [
+          "PXD029718",
+          "PXD032107"
+        ],
+        "id_space": "gene_symbol",
+        "compartment_scope": "Within-Compartment (Renal Epithelial Cells)"
+      },
+      {
+        "name": "4-Way Human Intracellular Renal Proteomics",
+        "datasets": [
+          "PXD040812",
+          "PXD029718",
+          "PXD025838",
+          "PXD032107"
+        ],
+        "id_space": "gene_symbol",
+        "compartment_scope": "Within-Compartment (Renal Cells)"
+      },
+      {
+        "name": "5-Way Intracellular + Tubuloid Proteomics",
+        "datasets": [
+          "PXD040812",
+          "PXD029718",
+          "PXD025838",
+          "PXD032107",
+          "PXD027142"
+        ],
+        "id_space": "gene_symbol",
+        "compartment_scope": "Mixed Renal Epithelial / Tubuloid"
+      },
+      {
+        "name": "Paired Organoid Cell + Secretome",
+        "datasets": [
+          "PXD029718",
+          "PXD029696"
+        ],
+        "id_space": "gene_symbol",
+        "compartment_scope": "Cross-Compartment (Cell vs Secretome)"
+      },
+      {
+        "name": "Tubular EVs + Clinical Urinary EVs",
+        "datasets": [
+          "PXD027142",
+          "PXD082954",
+          "PXD065380"
+        ],
+        "id_space": "gene_symbol",
+        "compartment_scope": "Cross-Compartment (Tubular EV + uEV)"
+      },
+      {
+        "name": "Organoid Secretome + Tubular EV + uEV",
+        "datasets": [
+          "PXD029696",
+          "PXD027142",
+          "PXD082954",
+          "PXD065380"
+        ],
+        "id_space": "gene_symbol",
+        "compartment_scope": "Cross-Compartment (Secretome + EV)"
+      },
+      {
+        "name": "All 8 Sample-Matrix Human Proteomics",
+        "datasets": [
+          "PXD040812",
+          "PXD029718",
+          "PXD029696",
+          "PXD027142",
+          "PXD025838",
+          "PXD032107",
+          "PXD082954",
+          "PXD065380"
+        ],
+        "id_space": "gene_symbol",
+        "compartment_scope": "All Proteomics"
+      },
+      {
+        "name": "Human CKD Biopsy Cohorts (ERCB)",
+        "datasets": [
+          "GSE104948",
+          "GSE104954"
+        ],
+        "id_space": "probe_id",
+        "compartment_scope": "Within-Compartment (ERCB CKD Biopsies)"
+      },
+      {
+        "name": "Human AKI Biopsy + Organoid Hypoxia RNA-seq",
+        "datasets": [
+          "GSE139061",
+          "GSE278562"
+        ],
+        "id_space": "gene_symbol",
+        "compartment_scope": "Cross-Model Transcriptomics (AKI + Hypoxia)"
+      }
     ]
   },
   "markers": {
-    "misev_cat1_surface": ["CD9", "CD63", "CD81", "ITGB1", "BSG"],
-    "misev_cat2_cytosol": ["PDCD6IP", "TSG101", "SDCBP", "FLOT1", "FLOT2", "HSPA8", "HSP90AA1", "ANXA2", "ANXA5"],
-    "misev_cat3_coisolated": ["ALB", "APOA1", "APOB", "CALR", "CANX", "TOMM20", "LMNA"],
+    "misev_cat1_surface": [
+      "CD9",
+      "CD63",
+      "CD81",
+      "ITGB1",
+      "BSG"
+    ],
+    "misev_cat2_cytosol": [
+      "PDCD6IP",
+      "TSG101",
+      "SDCBP",
+      "FLOT1",
+      "FLOT2",
+      "HSPA8",
+      "HSP90AA1",
+      "ANXA2",
+      "ANXA5"
+    ],
+    "misev_cat3_coisolated": [
+      "ALB",
+      "APOA1",
+      "APOB",
+      "CALR",
+      "CANX",
+      "TOMM20",
+      "LMNA"
+    ],
     "aki_maladaptive_markers": [
-      "HAVCR1", "LCN2", "VCAM1", "C3", "CXCL1", "CCL2", "ICAM1", "IL6",
-      "TIMP2", "IGFBP7", "SPP1", "KRT18", "KRT8", "PROM1", "SOX9",
-      "COL1A1", "COL3A1", "FN1", "ACTA2", "TGFB1", "MMP7", "CD44", "NFKB1", "RELA"
+      "HAVCR1",
+      "LCN2",
+      "VCAM1",
+      "C3",
+      "CXCL1",
+      "CCL2",
+      "ICAM1",
+      "IL6",
+      "TIMP2",
+      "IGFBP7",
+      "SPP1",
+      "KRT18",
+      "KRT8",
+      "PROM1",
+      "SOX9",
+      "COL1A1",
+      "COL3A1",
+      "FN1",
+      "ACTA2",
+      "TGFB1",
+      "MMP7",
+      "CD44",
+      "NFKB1",
+      "RELA"
     ]
   },
   "compartments": {
@@ -85,7 +233,11 @@
       "sdrf_file": "PXD040812_community_annotated.sdrf.tsv",
       "transform": "none",
       "value_scale": "linear",
-      "de_contrast": {"timepoint": "48h", "case": "TNFa-50", "control": "Ctrl"}
+      "de_contrast": {
+        "timepoint": "48h",
+        "case": "TNFa-50",
+        "control": "Ctrl"
+      }
     },
     "PXD029718": {
       "compartment": "Whole Organoid Cell Proteomics",
@@ -95,7 +247,10 @@
       "pg_file": "Set2_Pellet-MaxQuant-txt__proteinGroups.txt",
       "transform": "none",
       "value_scale": "linear",
-      "de_contrast": {"case_substr": "48h_TNFa", "ctrl_substr": "48h_VC"}
+      "de_contrast": {
+        "case_substr": "48h_TNFa",
+        "ctrl_substr": "48h_VC"
+      }
     },
     "PXD029696": {
       "compartment": "Secretome / Supernatant Proteomics",
@@ -105,7 +260,10 @@
       "pg_file": "Set3_MaxQuant-txt__proteinGroups.txt",
       "transform": "none",
       "value_scale": "linear",
-      "de_contrast": {"case_group": "S_48h_TNFa", "ctrl_group": "S_48h_VC"}
+      "de_contrast": {
+        "case_group": "S_48h_TNFa",
+        "ctrl_group": "S_48h_VC"
+      }
     },
     "PXD027142": {
       "compartment": "Tubuloid & EV Proteomics",
@@ -114,9 +272,15 @@
       "subdir": "nephro/PXD027142",
       "pg_exp1": "txt_exp1_dec2020__proteinGroups.txt",
       "pg_exp2": "txt_experiment2_nov2020__proteinGroups.txt",
-      "transform": "none",
-      "value_scale": "linear",
-      "de_contrast": {"case_group": "EV", "ctrl_group": "CTRL"}
+      "transform": "log2_zero_to_nan",
+      "value_scale": "log2",
+      "de_contrast": {
+        "case_group": "EV",
+        "ctrl_group": "CTRL"
+      },
+      "zero_as_missing": true,
+      "min_obs_per_group_de": 2,
+      "sample_grouping_note": "Group assigned from prefix split (CTRL, EV, OAT1). PRIDE PXD027142 has no SDRF mapping raw filenames (EV_55, EV_57_58, EV_61, EV_CIPTEC) to EV-OAT1 vs EV-14.4 in PMC9284832; EV_CIPTEC sensitivity cohort (n=3) and complete-case cohort (4/4) are exported alongside primary EV n=4."
     },
     "PXD025838": {
       "compartment": "Whole Kidney Organoid Proteomics (Baseline)",
@@ -146,7 +310,10 @@
       "design_file": "experimentalDesignTemplate.txt",
       "transform": "none",
       "value_scale": "linear",
-      "de_contrast": {"case_group": "TNFa", "ctrl_group": "Vehicle"}
+      "de_contrast": {
+        "case_group": "TNFa",
+        "ctrl_group": "Vehicle"
+      }
     },
     "PXD082954": {
       "compartment": "Isolated EV Proteomics",
