@@ -77,3 +77,46 @@
 !data/KPMP/regional_proteomics/fa31f3e8-1e84-40cc-b0ec-828ad6a19d1b_regional_proteomics_aggregated_data_v2/DataLake_DEPs.txt
 !data/KPMP/regional_proteomics/fa31f3e8-1e84-40cc-b0ec-828ad6a19d1b_regional_proteomics_aggregated_data_v2/DataLake_metadata.txt
 !data/KPMP/regional_proteomics/fa31f3e8-1e84-40cc-b0ec-828ad6a19d1b_regional_proteomics_aggregated_data_v2/DataLake_spectralCounts.txt
+
+
+# Active 3-notebook Homo sapiens suite + moved legacy EDA notebooks
+!notebooks/Master_Human_AKI_2D_vs_3D_EV_MultiOmics_Analysis.ipynb
+!notebooks/Renal_Microenvironment_MultiOmics_Spatial_Analysis.ipynb
+!notebooks/Comprehensive_Pathway_EV_Kidney_Enrichment_Analysis.ipynb
+!notebooks/EDA/
+!notebooks/EDA/*.ipynb
+
+# Environment lockfile, changelog, and Knowledge Graph v2
+!config/requirements_ev_analysis_lock.txt
+!logs/
+!logs/changelog.md
+!kg/
+!kg/nephro_ev_kg_v2_standalone.json
+!kg/nephro_ev_kg_v2_standalone.graphml
+
+# Compact provenance manifests, OmniPath LR, MSigDB v2026.2.Hs, Pathway Commons PC2/v14, decoupler priors, and custom_renal_ev_v1 GMTs
+# (Raw EV databases >50 MiB and GSE211785 CosMx .h5ad.gz remain local-only and hashed in the manifests below)
+!data/geo/microenvironment_atlas_sha256.json
+!data/KPMP/gene_sets/pathway_ev_db_manifest_sha256.json
+!data/KPMP/gene_sets/omnipath_human_ligrecextra_ONLY.tsv
+!data/KPMP/gene_sets/custom_renal_ev_v1/
+!data/KPMP/gene_sets/custom_renal_ev_v1/**
+!data/KPMP/gene_sets/msigdb_v2026_2_Hs/
+!data/KPMP/gene_sets/msigdb_v2026_2_Hs/*.gmt
+!data/KPMP/gene_sets/pathway_commons/
+!data/KPMP/gene_sets/pathway_commons/pc-hgnc.gmt.gz
+!data/KPMP/gene_sets/decoupler_human/
+!data/KPMP/gene_sets/decoupler_human/*.tsv
+
+# Executable audit tables & Cytoscape EnrichmentMap exports
+!results_master/
+!results_master/tables/
+!results_master/tables/executable_audit_results.csv
+!results_microenv/
+!results_microenv/tables/
+!results_microenv/tables/microenv_executable_audit.csv
+!results_enrichment/
+!results_enrichment/tables/
+!results_enrichment/tables/enrichment_executable_audit.csv
+!results_enrichment/enrichmentmap_cytoscape/
+!results_enrichment/enrichmentmap_cytoscape/*.tsv

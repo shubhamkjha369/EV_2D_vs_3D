@@ -1,0 +1,79 @@
+{
+  "collection": "custom_renal_ev_v1",
+  "created_at": "2026-12-24_17-38-51",
+  "organism": "Homo sapiens ONLY",
+  "upstream_sources": [
+    "MSigDB v2026.2.Hs",
+    "Vesiclepedia 5.1 (Homo sapiens)",
+    "ExoCarta 6 (Homo sapiens)"
+  ],
+  "note": "Programmatically assembled from authoritative public ontologies/EV databases; zero hand-typed gene lists. EV biogenesis/trafficking is strictly separated from EV cargo observations.",
+  "n_gmt_files": 16,
+  "n_gene_sets": 78,
+  "files": {
+    "AKI/Failed_Repair_CellCycle.gmt": {
+      "size_bytes": 3792,
+      "sha256": "4f57adf6e093ae54a670317be6f3389838a890125d12131aa5eb6a3f340e1b21"
+    },
+    "AKI/Hypoxia.gmt": {
+      "size_bytes": 1386,
+      "sha256": "bfed1cc886459c82c5751227e9316b00e5e76a55c1873808768513b2953c5484"
+    },
+    "AKI/Oxidative_Stress.gmt": {
+      "size_bytes": 4125,
+      "sha256": "b13acc097d6c19d0fe910877e5d69860d1c4e9a04d41443beb0bb23efdc88751"
+    },
+    "AKI/Tubular_Injury.gmt": {
+      "size_bytes": 4803,
+      "sha256": "4f12b8e160d757754e702619daabc6461cb4bafd904970a4e5348eb0a1a1d50d"
+    },
+    "CKD/Chronic_Inflammation.gmt": {
+      "size_bytes": 3148,
+      "sha256": "96c9c8828c03ca85e8e908cae584ca8680444d274cff2c575cb1dfe6bb79f351"
+    },
+    "CKD/Tubulointerstitial_Fibrosis_Disease.gmt": {
+      "size_bytes": 987,
+      "sha256": "cf1514bc23104064adf95406566891b9dc83ae1f403ac3ada22cbc96db80bd69"
+    },
+    "EV/EV_Biogenesis_and_Trafficking.gmt": {
+      "size_bytes": 6861,
+      "sha256": "2b70020fefb005f762198ab86b2bda3c010b4ac5a6e2b533e2c25c248965575c"
+    },
+    "EV/EV_Cargo_Reference_Vesiclepedia_ExoCarta.gmt": {
+      "size_bytes": 13307,
+      "sha256": "74d05fd6d3b23df5d1b77d6df832ac65787f97e3777d8f927ef8c242a4250927"
+    },
+    "FIBROSIS/Collagen_Biosynthesis.gmt": {
+      "size_bytes": 1250,
+      "sha256": "951d0ab9cd51e01589394dcf89d1afe022320b7ea63a2e5633d672be989a9ac6"
+    },
+    "FIBROSIS/ECM_Organisation.gmt": {
+      "size_bytes": 3613,
+      "sha256": "471930267499917585f2745c6246d828c4110e1378c378c6f33c42f3c3a42c30"
+    },
+    "FIBROSIS/TGF_Beta_Signalling.gmt": {
+      "size_bytes": 2349,
+      "sha256": "6427f929196c4f3e4735eaf8f137e9a91acf8831af0ee6fc8980da0cfb44b2c4"
+    },
+    "IMMUNE/Macrophage_Complement_IFN_Tcell.gmt": {
+      "size_bytes": 4194,
+      "sha256": "e571cd40c3517a8c42eb6303e6016608871f3c9ede37a3b09365e783e7a85984"
+    },
+    "METABOLISM/Fatty_Acid_Oxidation.gmt": {
+      "size_bytes": 1959,
+      "sha256": "c76847c130350a4deb573712dd05ca22ba32c5155c34e0d1e6e6c89d3f9299af"
+    },
+    "METABOLISM/Glycolysis.gmt": {
+      "size_bytes": 1499,
+      "sha256": "89d413948bbb0fd9ce2e570a7d84f67e75bf9935386cd7543e57982ed65fd83e"
+    },
+    "METABOLISM/Mitochondrial_OXPHOS.gmt": {
+      "size_bytes": 3774,
+      "sha256": "e7fcae862c31fb52b6024e435f8ba6bc0b52c2d6facb1b2f0db120ac3581c56e"
+    },
+    "RENAL_CELL_TYPES/KPMP_Lake_Adult_Kidney_C8.gmt": {
+      "size_bytes": 38600,
+      "sha256": "6915676cc711b27298287634c523019a46aad083b67cd5df2539cf7e04e77878"
+    }
+  }
+}

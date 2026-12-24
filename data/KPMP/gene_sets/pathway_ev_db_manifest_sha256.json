@@ -1,0 +1,212 @@
+[
+  {
+    "source": "MSigDB",
+    "version": "2026.2.Hs",
+    "organism": "Homo sapiens (filtered where multi-species)",
+    "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Hs/h.all.v2026.2.Hs.symbols.gmt",
+    "path": "data/KPMP/gene_sets/msigdb_v2026_2_Hs/h.all.v2026.2.Hs.symbols.gmt",
+    "size_bytes": 48694,
+    "sha256": "56bba1300555fb6302844fc8cdca63406eb50fa1a2472ec86468747efb3fb89b",
+    "timestamp": "2026-12-24_17-34-59"
+  },
+  {
+    "source": "MSigDB",
+    "version": "2026.2.Hs",
+    "organism": "Homo sapiens (filtered where multi-species)",
+    "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Hs/c2.cp.v2026.2.Hs.symbols.gmt",
+    "path": "data/KPMP/gene_sets/msigdb_v2026_2_Hs/c2.cp.v2026.2.Hs.symbols.gmt",
+    "size_bytes": 1724569,
+    "sha256": "48d539688720cfec3ed7c54b241f6f8fd4ddeeaf6d4ae02d2aba761acdbafd07",
+    "timestamp": "2026-12-24_17-35-02"
+  },
+  {
+    "source": "MSigDB",
+    "version": "2026.2.Hs",
+    "organism": "Homo sapiens (filtered where multi-species)",
+    "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Hs/c2.cp.biocarta.v2026.2.Hs.symbols.gmt",
+    "path": "data/KPMP/gene_sets/msigdb_v2026_2_Hs/c2.cp.biocarta.v2026.2.Hs.symbols.gmt",
+    "size_bytes": 57695,
+    "sha256": "247f2f318ca6b6e0675f6d2313e6d66db95f7043535fb653a25a30ddbcf14d52",
+    "timestamp": "2026-12-24_17-35-03"
+  },
+  {
+    "source": "MSigDB",
+    "version": "2026.2.Hs",
+    "organism": "Homo sapiens (filtered where multi-species)",
+    "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Hs/c2.cp.kegg_medicus.v2026.2.Hs.symbols.gmt",
+    "path": "data/KPMP/gene_sets/msigdb_v2026_2_Hs/c2.cp.kegg_medicus.v2026.2.Hs.symbols.gmt",
+    "size_bytes": 209015,
+    "sha256": "b979a38886510032f310f735b44c78545d578de7d8d3d074ece378cd6e15a906",
+    "timestamp": "2026-12-24_17-35-04"
+  },
+  {
+    "source": "MSigDB",
+    "version": "2026.2.Hs",
+    "organism": "Homo sapiens (filtered where multi-species)",
+    "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Hs/c2.cp.reactome.v2026.2.Hs.symbols.gmt",
+    "path": "data/KPMP/gene_sets/msigdb_v2026_2_Hs/c2.cp.reactome.v2026.2.Hs.symbols.gmt",
+    "size_bytes": 921406,
+    "sha256": "a54f00e2016a90dfbfb33569ee45fed81633eaa2cac6da36be10ac4c3c106708",
+    "timestamp": "2026-12-24_17-35-07"
+  },
+  {
+    "source": "MSigDB",
+    "version": "2026.2.Hs",
+    "organism": "Homo sapiens (filtered where multi-species)",
+    "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Hs/c2.cp.wikipathways.v2026.2.Hs.symbols.gmt",
+    "path": "data/KPMP/gene_sets/msigdb_v2026_2_Hs/c2.cp.wikipathways.v2026.2.Hs.symbols.gmt",
+    "size_bytes": 365145,
+    "sha256": "7d395b64048ce34be2c77897c2d2c7ebc0fefbb90bb2f1d2f62c4f822d0031c5",
+    "timestamp": "2026-12-24_17-35-08"
+  },
+  {
+    "source": "MSigDB",
+    "version": "2026.2.Hs",
+    "organism": "Homo sapiens (filtered where multi-species)",
+    "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Hs/c5.go.bp.v2026.2.Hs.symbols.gmt",
+    "path": "data/KPMP/gene_sets/msigdb_v2026_2_Hs/c5.go.bp.v2026.2.Hs.symbols.gmt",
+    "size_bytes": 4225989,
+    "sha256": "c52dedc2e3aa722406a2a0829b29e11d22deb962714a90b763a0f8cc45c17c9e",
+    "timestamp": "2026-12-24_17-35-11"
+  },
+  {
+    "source": "MSigDB",
+    "version": "2026.2.Hs",
+    "organism": "Homo sapiens (filtered where multi-species)",
+    "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Hs/c5.go.mf.v2026.2.Hs.symbols.gmt",
+    "path": "data/KPMP/gene_sets/msigdb_v2026_2_Hs/c5.go.mf.v2026.2.Hs.symbols.gmt",
+    "size_bytes": 991945,
+    "sha256": "67c014068818cdbf2bc2ee9f450df761675de981b1c87279227281a739a3d719",
+    "timestamp": "2026-12-24_17-35-13"
+  },
+  {
+    "source": "MSigDB",
+    "version": "2026.2.Hs",
+    "organism": "Homo sapiens (filtered where multi-species)",
+    "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Hs/c5.go.cc.v2026.2.Hs.symbols.gmt",
+    "path": "data/KPMP/gene_sets/msigdb_v2026_2_Hs/c5.go.cc.v2026.2.Hs.symbols.gmt",
+    "size_bytes": 765818,
+    "sha256": "96f1e50b7c7779eaf5f2f17d5734dcf834b7eb26a8b0b4955dc37804ec2b364c",
+    "timestamp": "2026-12-24_17-35-16"
+  },
+  {
+    "source": "MSigDB",
+    "version": "2026.2.Hs",
+    "organism": "Homo sapiens (filtered where multi-species)",
+    "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Hs/c7.immunesigdb.v2026.2.Hs.symbols.gmt",
+    "path": "data/KPMP/gene_sets/msigdb_v2026_2_Hs/c7.immunesigdb.v2026.2.Hs.symbols.gmt",
+    "size_bytes": 6661163,
+    "sha256": "50df0ae2658a1a26b9f19f3b51deff7946d896cd7c31c0033ae1c065b2e6d167",
+    "timestamp": "2026-12-24_17-35-19"
+  },
+  {
+    "source": "MSigDB",
+    "version": "2026.2.Hs",
+    "organism": "Homo sapiens (filtered where multi-species)",
+    "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Hs/c8.all.v2026.2.Hs.symbols.gmt",
+    "path": "data/KPMP/gene_sets/msigdb_v2026_2_Hs/c8.all.v2026.2.Hs.symbols.gmt",
+    "size_bytes": 1129789,
+    "sha256": "c77d094f3cdcc1e41353de80cb3ccd914a11bb5e6813a6b739e8faf764f244ba",
+    "timestamp": "2026-12-24_17-35-22"
+  },
+  {
+    "source": "Vesiclepedia",
+    "version": "5.1",
+    "organism": "Homo sapiens (filtered where multi-species)",
+    "url": "https://www.microvesicles.org/Archive/VESICLEPEDIA_PROTEIN_MRNA_DETAILS_5.1.txt",
+    "path": "data/KPMP/gene_sets/ev_databases/VESICLEPEDIA_PROTEIN_MRNA_DETAILS_5.1.txt",
+    "size_bytes": 34372415,
+    "sha256": "6c02f035f801ed3b91ef96c71d7fefa0fe7a76d5dbae2b35fea2c95405844429",
+    "timestamp": "2026-12-24_17-36-14"
+  },
+  {
+    "source": "Vesiclepedia",
+    "version": "5.1",
+    "organism": "Homo sapiens (filtered where multi-species)",
+    "url": "https://www.microvesicles.org/Archive/VESICLEPEDIA_EXPERIMENT_DETAILS_5.1.txt",
+    "path": "data/KPMP/gene_sets/ev_databases/VESICLEPEDIA_EXPERIMENT_DETAILS_5.1.txt",
+    "size_bytes": 997028,
+    "sha256": "6e48b82960142c8f26e263ba59095297d8948f76b110636dda809ea79ae19289",
+    "timestamp": "2026-12-24_17-36-20"
+  },
+  {
+    "source": "ExoCarta",
+    "version": "6",
+    "organism": "Homo sapiens (filtered where multi-species)",
+    "url": "https://www.exocarta.org/Archive/ExoCarta_protein_mRNA_details_6.txt",
+    "path": "data/KPMP/gene_sets/ev_databases/ExoCarta_protein_mRNA_details_6.txt",
+    "size_bytes": 7657122,
+    "sha256": "24dc9cc3c23fb75753d0e2a5c1340c32d433d612820f9b7bc6f80731877a9c89",
+    "timestamp": "2026-12-24_17-36-27"
+  },
+  {
+    "source": "ExoCarta",
+    "version": "6",
+    "organism": "Homo sapiens (filtered where multi-species)",
+    "url": "https://www.exocarta.org/Archive/ExoCarta_top100_protein_details_6.txt",
+    "path": "data/KPMP/gene_sets/ev_databases/ExoCarta_top100_protein_details_6.txt",
+    "size_bytes": 944,
+    "sha256": "1b67ef59a20818f527b992295d23d6ed0c24bab808c6e3261d3823e845ffc7d2",
+    "timestamp": "2026-12-24_17-36-28"
+  },
+  {
+    "source": "VESICLEPEDIA_HomoSapiensFiltered",
+    "version": "5.1",
+    "organism": "Homo sapiens ONLY",
+    "url": "derived_from:VESICLEPEDIA_PROTEIN_MRNA_DETAILS_5.1.txt",
+    "path": "data/KPMP/gene_sets/ev_databases/vesiclepedia_5_1_human_only.tsv",
+    "size_bytes": 29383844,
+    "sha256": "fc6ec1c3e9b679b81541fbcff83262cc8597e90bbf4cf71b03bdbadc02195034",
+    "timestamp": "2026-12-24_17-36-29"
+  },
+  {
+    "source": "ExoCarta_HomoSapiensFiltered",
+    "version": "6",
+    "organism": "Homo sapiens ONLY",
+    "url": "derived_from:ExoCarta_protein_mRNA_details_6.txt",
+    "path": "data/KPMP/gene_sets/ev_databases/exocarta_6_human_only.tsv",
+    "size_bytes": 6728762,
+    "sha256": "0fa8f07bea7754a30130dcf5cb25bed9136c70c7e8e2f701dfa49f8ee52af701",
+    "timestamp": "2026-12-24_17-36-30"
+  },
+  {
+    "source": "decoupler_omnipath",
+    "version": "decoupler-2.1.6",
+    "organism": "Homo sapiens",
+    "url": "decoupler.op.progeny(organism='human')",
+    "path": "data/KPMP/gene_sets/decoupler_human/progeny_human_top500.tsv",
+    "size_bytes": 338894,
+    "sha256": "13ded0e2ee50423c9d333b69e407dd2a1c0b052a50437baa10cc7e047ec44402",
+    "timestamp": "2026-12-24_17-36-35"
+  },
+  {
+    "source": "decoupler_omnipath",
+    "version": "decoupler-2.1.6",
+    "organism": "Homo sapiens",
+    "url": "decoupler.op.dorothea(organism='human')",
+    "path": "data/KPMP/gene_sets/decoupler_human/dorothea_human_ABC.tsv",
+    "size_bytes": 860286,
+    "sha256": "3e03e1752f56987419e7883c1477f2b5bda4e7ac4d0e50928f5cc8a4279112b5",
+    "timestamp": "2026-12-24_17-36-36"
+  },
+  {
+    "source": "decoupler_omnipath",
+    "version": "decoupler-2.1.6",
+    "organism": "Homo sapiens",
+    "url": "decoupler.op.collectri(organism='human')",
+    "path": "data/KPMP/gene_sets/decoupler_human/collectri_human.tsv",
+    "size_bytes": 2457362,
+    "sha256": "9fc7fdbf6d701c186a62c94dc126bf74ccd824a4160c15b332a0bb9d95584ede",
+    "timestamp": "2026-12-24_17-36-57"
+  },
+  {
+    "source": "PathwayCommons_PC2",
+    "version": "v14",
+    "organism": "Homo sapiens (HGNC)",
+    "url": "https://download.baderlab.org/PathwayCommons/PC2/v14/pc-hgnc.gmt.gz",
+    "path": "data/KPMP/gene_sets/pathway_commons/pc-hgnc.gmt.gz",
+    "size_bytes": 262513,
+    "sha256": "752c61040a4d82b97efe9c8fe412aad45e4a61b221442c3a34c0f2b70929872f",
+    "timestamp": "2026-12-24_17-37-01"
+  }
+]

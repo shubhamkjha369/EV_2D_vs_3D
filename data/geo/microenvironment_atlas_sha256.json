@@ -1,0 +1,527 @@
+[
+  {
+    "rel_path": "data\\geo\\GSE211785\\GSE211785_7_13_23_slide0_annotated_iPTsubclusters.h5ad.gz",
+    "size_bytes": 650287619,
+    "sha256": "b2f29d078808214975fc9bb2feefb164d20e4032eb2806ee0903d10139f4d7a5"
+  },
+  {
+    "rel_path": "data\\geo\\GSE211785\\GSE211785_EXPORT_scRNA-seq_snRNA-seq_snATAC-seq_umap.txt.gz",
+    "size_bytes": 5745305,
+    "sha256": "3ac11935e5101165cf38a59bdc52dc1fafcfd2d1e2e4c6ec8521dbe43856ad69"
+  },
+  {
+    "rel_path": "data\\geo\\GSE211785\\GSE211785_EXPORT_ST_umap.txt.gz",
+    "size_bytes": 705335,
+    "sha256": "e18730953388beda62a98ef5f8b719c5cf87ccfb9d1674ae6d5e9a60da280902"
+  },
+  {
+    "rel_path": "data\\geo\\GSE211785\\GSE211785_scRNA-seq_snRNA-seq_snATAC-seq_metadata.txt.gz",
+    "size_bytes": 9524635,
+    "sha256": "f10e67a2856e070d1a7968de842251b5f2ea61c8c036edab4b97e17d48c4ab14"
+  },
+  {
+    "rel_path": "data\\geo\\GSE211785\\GSE211785_ST_metadata.txt.gz",
+    "size_bytes": 833714,
+    "sha256": "17a51c8013dc0e2dcc342ead1b9e7133bf7e0c68da19ec54318dbd4134cec9a6"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227486_CellClusters-32459.d20h-Rep1.tsv.gz",
+    "size_bytes": 254104,
+    "sha256": "ef22db7f3c7e0f0abd96ab96591e87aa2bc90cfd954ec11c9dfeed3654d84537"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227486_Cells-32459-d20h-Rep1.tsv.gz",
+    "size_bytes": 805846,
+    "sha256": "ff077361d35350ee0e2409df55c69f76a838fac3f7b5bdd4130c8bad9e641fcc"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227486_Counts-32459-d20h-Rep1.tsv.gz",
+    "size_bytes": 4169921,
+    "sha256": "6f6f210343424c3c04a3fed402893d8e1010c8590e6a0d748649be7cd7a0ece7"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227486_PseudoBulk-log2CPM-32459.d20h-Rep1.tsv.gz",
+    "size_bytes": 12009,
+    "sha256": "c99f0f29b6216c01f43c1982c3284997747b5581a14ebcef8792e851258dff8b"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227487_CellClusters-32459.d20h-Rep2.tsv.gz",
+    "size_bytes": 141490,
+    "sha256": "6ed0eb8f28f2dcd4fab73c5ed347d6662ef049b36c98b7b1a787132f8f973c72"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227487_Cells-32459-d20h-Rep2.tsv.gz",
+    "size_bytes": 427016,
+    "sha256": "808e1ace0b10630971afe26131008f2a1e368b055c050f2d6b377f08cdc4746c"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227487_Counts-32459-d20h-Rep2.tsv.gz",
+    "size_bytes": 2264602,
+    "sha256": "15fb4bbd7c99d261547f85787def77f6298b354a5ebe5afbbb8f946b1731aa26"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227487_PseudoBulk-log2CPM-32459.d20h-Rep2.tsv.gz",
+    "size_bytes": 11850,
+    "sha256": "35382d505f287a9de2ba16f9f0172773a8942087de61d4568685b1c93c56cb31"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227488_CellClusters-32459.d20h-Rep3.tsv.gz",
+    "size_bytes": 240395,
+    "sha256": "fbe17432b5d05564bcda4db7d700239c2a41c9b435b662d90fe8ce96bdf79975"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227488_Cells-32459-d20h-Rep3.tsv.gz",
+    "size_bytes": 726467,
+    "sha256": "157b830395c5d6b14afdc08075c8f2027e316377a01b572bcf430a92f3dfc845"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227488_Counts-32459-d20h-Rep3.tsv.gz",
+    "size_bytes": 3747422,
+    "sha256": "98cb33a4b96bce4d978f24d0f33f89de9e4901c00b7295cf9b22fb7c010a44c4"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227488_PseudoBulk-log2CPM-32459.d20h-Rep3.tsv.gz",
+    "size_bytes": 11872,
+    "sha256": "b46897b69f004fc13db53451f92266016f6dff1b2bb28c91faf0a3b2d8910a2b"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227489_CellClusters-32459.d20n-Rep1.tsv.gz",
+    "size_bytes": 125515,
+    "sha256": "2759d2aa32778f2f4602db14d3834b93d4b75d6de4a0a7b2174722fdc6c193f7"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227489_Cells-32459-d20n-Rep1.tsv.gz",
+    "size_bytes": 398474,
+    "sha256": "50d2678a64cba31d83ffbd0bbc46404f066c601373babc9f7716eff11e20a5a8"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227489_Counts-32459-d20n-Rep1.tsv.gz",
+    "size_bytes": 2640992,
+    "sha256": "2df52a81c971ed75928e383c766da90461fbd10aa78b1bfec0a61639ef327295"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227489_PseudoBulk-log2CPM-32459.d20n-Rep1.tsv.gz",
+    "size_bytes": 11695,
+    "sha256": "095e30dd252b83d0499326f67b59d3737207455922908892ff52f817c1f629df"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227490_CellClusters-32459.d20n-Rep2.tsv.gz",
+    "size_bytes": 251955,
+    "sha256": "2e66a9640df7b817f1aff23963580ac0cdd043c953e946bd1f71821918b1d9e7"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227490_Cells-32459-d20n-Rep2.tsv.gz",
+    "size_bytes": 774288,
+    "sha256": "81b6ab4d07abcd2e3ec301ea05daa13b40aa585138183b7328763c4b28859287"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227490_Counts-32459-d20n-Rep2.tsv.gz",
+    "size_bytes": 5279444,
+    "sha256": "21706e3508ef4ff37f478e2ae998120ec8325a03320156de30fba4298af1e0be"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227490_PseudoBulk-log2CPM-32459.d20n-Rep2.tsv.gz",
+    "size_bytes": 12322,
+    "sha256": "597b9edf4d8334381e8b9a967bbf0b7687cfae1f4ff75402063f70604a648058"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227491_CellClusters-32419.d25h-Rep1.tsv.gz",
+    "size_bytes": 35048,
+    "sha256": "ae2e69f1f8c3e03de027c15e2ffb8dc85909fcd6133da9138dffdbc82765d163"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227491_Cells-32419-d25h-Rep1.tsv.gz",
+    "size_bytes": 116554,
+    "sha256": "e33cc220d6d0e2bf6aacf58eaa41c84ab46d3cda63994a06254471a13d24da46"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227491_Counts-32419-d25h-Rep1.tsv.gz",
+    "size_bytes": 620486,
+    "sha256": "e253b75043da1cf4768c585b39360f0424bbef310db9314ab2262522a940e5c7"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227491_PseudoBulk-log2CPM-32419.d25h-Rep1.tsv.gz",
+    "size_bytes": 9969,
+    "sha256": "3735fafc3f46634422be2e7a2bd0bb4a4a813caaf67fd3c53cce94b9625df208"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227492_CellClusters-32419.d25h-Rep2.tsv.gz",
+    "size_bytes": 59246,
+    "sha256": "bc440895a1f7cba0ce871c74090dba117a254529aa54ad3cbca3d0097e77cf42"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227492_Cells-32419-d25h-Rep2.tsv.gz",
+    "size_bytes": 182677,
+    "sha256": "8bed56404d218561f4955e19a6dd49b05e5851cc2071ad892a51421149f33742"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227492_Counts-32419-d25h-Rep2.tsv.gz",
+    "size_bytes": 779171,
+    "sha256": "b9776d2f6afcef4dc51d23bd483ce0c47418aa4b92cce089a45cf780606c5b47"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227492_PseudoBulk-log2CPM-32419.d25h-Rep2.tsv.gz",
+    "size_bytes": 10931,
+    "sha256": "5514cab5aed729860fbeebe0f86690110a6d6cf0fc81ebb44f4332f34feaa31b"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227493_CellClusters-32419.d25h-Rep3.tsv.gz",
+    "size_bytes": 79445,
+    "sha256": "ce23a9cd4f07f892415cae1cfbdeea6725d3735de4eb58e55034fab1e7a7fe8b"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227493_Cells-32419-d25h-Rep3.tsv.gz",
+    "size_bytes": 238251,
+    "sha256": "0a34c205060a98700e762016e1dbb64ff96567e27129acce4fbfe8572fd9d1b5"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227493_Counts-32419-d25h-Rep3.tsv.gz",
+    "size_bytes": 947736,
+    "sha256": "d34e1e3528f38961522e950428679911d3299c26c8b4fc3a4369a7928e198025"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227493_PseudoBulk-log2CPM-32419.d25h-Rep3.tsv.gz",
+    "size_bytes": 11297,
+    "sha256": "e04fc5034712ec8d4de9d5a3246cd6e3ec2a3b803681c214432c3b6bcc1ab1a5"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227494_CellClusters-32459.d25h-Rep1.tsv.gz",
+    "size_bytes": 300726,
+    "sha256": "23e0b7db636ed5dfd9db509f081f0cb8fda7aec04f9ab33f28b046b0ffd519e2"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227494_Cells-32459-d25h-Rep1.tsv.gz",
+    "size_bytes": 940602,
+    "sha256": "9814ed683b572ec3fb776bd4752cf9574d2dc951beb6473a28c38df19562ad9a"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227494_Counts-32459-d25h-Rep1.tsv.gz",
+    "size_bytes": 5493377,
+    "sha256": "1d0ca3535efa0bf11ad8a29bb9282acbd75abcef30b4fbc50e8e16962ed7859c"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227494_PseudoBulk-log2CPM-32459.d25h-Rep1.tsv.gz",
+    "size_bytes": 13006,
+    "sha256": "87ec33e81d6edb9b48f5d978181b53ecdfa1eedb89b6bfb916cf85ee8e618250"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227495_CellClusters-32459.d25h-Rep2.tsv.gz",
+    "size_bytes": 355133,
+    "sha256": "8ba374c8ffe80d9b341fa2edb18b9e1b348e9dd0e0254100a4548a5c7c6acb77"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227495_Cells-32459-d25h-Rep2.tsv.gz",
+    "size_bytes": 1197097,
+    "sha256": "5449e065a3fb203b4a0399f5f56b397f20b7d938f578863c1c756efa6d92de78"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227495_Counts-32459-d25h-Rep2.tsv.gz",
+    "size_bytes": 5416121,
+    "sha256": "824cbdec24066ff1f89b2e59981b366778f9df377e51279c8aa5ea33c2214f97"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227495_PseudoBulk-log2CPM-32459.d25h-Rep2.tsv.gz",
+    "size_bytes": 12608,
+    "sha256": "333659e63c1e80bcd96ab7738766de670bc935312a31d53e4837945dda4488d9"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227496_CellClusters-32459.d25h-Rep3.tsv.gz",
+    "size_bytes": 114864,
+    "sha256": "29074fff496e437d185604346f91232e9255c4af25ef67b1b234c57d9063e6ff"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227496_Cells-32459-d25h-Rep3.tsv.gz",
+    "size_bytes": 353331,
+    "sha256": "e7280d795b95c0edb9c813664c74c540bbea2ef72b6aa9da148cde9af76011ff"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227496_Counts-32459-d25h-Rep3.tsv.gz",
+    "size_bytes": 2020637,
+    "sha256": "dec9b5590c4b2773824cda510a8afe56dc4be96f6ea5871471e2efbc3436a271"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227496_PseudoBulk-log2CPM-32459.d25h-Rep3.tsv.gz",
+    "size_bytes": 12190,
+    "sha256": "27f5a1758306ea1b4c47894ea9770114c8b3d65970d5d25f3cd82070ee56700d"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227497_CellClusters-32419.d25n-Rep1.tsv.gz",
+    "size_bytes": 309157,
+    "sha256": "359c262e8d94ab3b7947f4b77a1d784cdf6407c06dadfc5112e5a928c98a306d"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227497_Cells-32419-d25n-Rep1.tsv.gz",
+    "size_bytes": 904098,
+    "sha256": "907e3e0c22f939bb9e655947cd8eab94457e88ccfce692c4a51f93481414542d"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227497_Counts-32419-d25n-Rep1.tsv.gz",
+    "size_bytes": 5325207,
+    "sha256": "8a2446d1d6a9cfb404dfdaa067dfbe86715b03ba600cbfdafdb43d76369ae448"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227497_PseudoBulk-log2CPM-32419.d25n-Rep1.tsv.gz",
+    "size_bytes": 12742,
+    "sha256": "b5f919217e27867e0586b29ab334cc514e925f01a59d960bdb9027005f78ee35"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227498_CellClusters-32419.d25n-Rep2.tsv.gz",
+    "size_bytes": 258571,
+    "sha256": "660fc22fac64c3936c4e0bac176f2a57231ebeaa591db720ebdf51689c046826"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227498_Cells-32419-d25n-Rep2.tsv.gz",
+    "size_bytes": 822520,
+    "sha256": "ec18fde2ca93b6ccf09e36ffe7d60d567c8cf68fb331eff81fea0574f3dba4e1"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227498_Counts-32419-d25n-Rep2.tsv.gz",
+    "size_bytes": 4566969,
+    "sha256": "3b8a472e92904e512806b4981b61830dc5c25af8decd02b20e00340f5fa873c9"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227498_PseudoBulk-log2CPM-32419.d25n-Rep2.tsv.gz",
+    "size_bytes": 12515,
+    "sha256": "eb4c96a1403af9207187362a7c40a68b2602e483f41cbe249259cd84c9719810"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227499_CellClusters-32419.d25n-Rep3.tsv.gz",
+    "size_bytes": 47899,
+    "sha256": "8d0cae25798411f081f300ca4437981275dd5398bb14e0d05729225619bea6d0"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227499_Cells-32419-d25n-Rep3.tsv.gz",
+    "size_bytes": 138478,
+    "sha256": "21025447df205b7ee5be1e773c1a1f2f2c64c55dc31d2d75fdf69ea2ff980f51"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227499_Counts-32419-d25n-Rep3.tsv.gz",
+    "size_bytes": 808556,
+    "sha256": "ac5875ed0f748dbeb4a9629c5390d6bc9cae368ee5cb757ca1a45ec0e1a12fb6"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227499_PseudoBulk-log2CPM-32419.d25n-Rep3.tsv.gz",
+    "size_bytes": 10374,
+    "sha256": "190c93772c32a65f46082aa10c00bee9a266c57d8d0825a61df7b57f86a316b2"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227500_CellClusters-32419.d25n-Rep4.tsv.gz",
+    "size_bytes": 145876,
+    "sha256": "dc49cc3f00fe48c02edc65c4eeaee9639056988fe6fc251e6776aa5be0b296d0"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227500_Cells-32419-d25n-Rep4.tsv.gz",
+    "size_bytes": 452461,
+    "sha256": "dd653528803f5699f578e2dba0c9a1bfda1e71291c4e89f46e12821615d2bd58"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227500_Counts-32419-d25n-Rep4.tsv.gz",
+    "size_bytes": 2404808,
+    "sha256": "c34330734e73d1d8fc1428de820c598b23a156411d7ae3bd782b468cbe8ae9c7"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227500_PseudoBulk-log2CPM-32419.d25n-Rep4.tsv.gz",
+    "size_bytes": 11982,
+    "sha256": "c61501a1097a9f7f52f4198ee143e0c9f8ef3d3db57c197f1721ee8010c13290"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227501_CellClusters-32459.d25n-Rep1.tsv.gz",
+    "size_bytes": 114364,
+    "sha256": "41937a87f2099c052c5a3b9c202cf32f8a75ac0cf066d4fa41c3876ed47cc5f8"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227501_Cells-32459-d25n-Rep1.tsv.gz",
+    "size_bytes": 333577,
+    "sha256": "cbda487bceac326177e74f49c61dfae18645ce283a2a9fd62643c2494a2fa2a3"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227501_Counts-32459-d25n-Rep1.tsv.gz",
+    "size_bytes": 2514690,
+    "sha256": "da87cd7d4005ff5883e1d62e6482139848461e6bce1c381411d238b4af0cd6c1"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227501_PseudoBulk-log2CPM-32459.d25n-Rep1.tsv.gz",
+    "size_bytes": 12330,
+    "sha256": "225782385a6d6cba2f4c96a664af7af4205522908dcbacd45ba23f3e97539129"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227502_CellClusters-32459.d25n-Rep2.tsv.gz",
+    "size_bytes": 259217,
+    "sha256": "228d2589ee992545535e98411ee5e2cb450e46f69ce586affc709293d3b5d808"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227502_Cells-32459-d25n-Rep2.tsv.gz",
+    "size_bytes": 795705,
+    "sha256": "f2db2749de82aead95f15ac8cc68ae630469a4afcc5f6933b2cd297271db56d4"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227502_Counts-32459-d25n-Rep2.tsv.gz",
+    "size_bytes": 5822385,
+    "sha256": "f06bde7cb762fa1c0cea6117e8f848ac9170a1979d2d1100b9f65e39372b7e5c"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227502_PseudoBulk-log2CPM-32459.d25n-Rep2.tsv.gz",
+    "size_bytes": 13123,
+    "sha256": "0d39031ea7abc86a703f76886fb9d396ff6e491a4c458ab84a089da4c56aa0a2"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227503_CellClusters-32419.d25h_5pct_imacs-Rep1.tsv.gz",
+    "size_bytes": 195492,
+    "sha256": "d7089c9852106df1dba108560fe26782f5c798ac38034d7b8c8dac66b123ef4d"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227503_Cells-32419-d25h_5pct_imacs-Rep1.tsv.gz",
+    "size_bytes": 619411,
+    "sha256": "88e74e3b3db4bd6ae8832bd61fd17a3e6a713090446e05d22bcc2e6f821b5e1e"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227503_Counts-32419-d25h_5pct_imacs-Rep1.tsv.gz",
+    "size_bytes": 2838282,
+    "sha256": "e78c726137a5d2e17a7476795347311401e20fab6af20ad9340912a3e601a423"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227503_PseudoBulk-log2CPM-32419.d25h_5pct_imacs-Rep1.tsv.gz",
+    "size_bytes": 14500,
+    "sha256": "25fa9b7053e65b88d4cd9f74fa0d4a9cc4b497bf89a46fafa0a3b6e6155a6495"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227504_CellClusters-32419.d25h_5pct_imacs-Rep2.tsv.gz",
+    "size_bytes": 21155,
+    "sha256": "034dae8126edae94d7e0d76fe138729d8c40f69f78700740e76d20c3f7a794a1"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227504_Cells-32419-d25h_5pct_imacs-Rep2.tsv.gz",
+    "size_bytes": 72937,
+    "sha256": "6d9f0cb8990369f263118578d1cc60284d69a979004327ced98bbeeb0cf69232"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227504_Counts-32419-d25h_5pct_imacs-Rep2.tsv.gz",
+    "size_bytes": 300910,
+    "sha256": "66864b6aa29a7b8ae7f02cd0f8c61b256caca10d3941a1ce6e8980a0e0390929"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227504_PseudoBulk-log2CPM-32419.d25h_5pct_imacs-Rep2.tsv.gz",
+    "size_bytes": 9084,
+    "sha256": "5a5f3867f02c447541c92922bc1622561d5285a8547e9436baf9949ebd85b053"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227505_CellClusters-32419.d25h_5pct_imacs-Rep3.tsv.gz",
+    "size_bytes": 116574,
+    "sha256": "5903fdadc9d70daa634f569b2662c4f19ea0a11837ff6075f4a23d1b3e5fe384"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227505_Cells-32419-d25h_5pct_imacs-Rep3.tsv.gz",
+    "size_bytes": 356872,
+    "sha256": "6082167083ff190e648c7df82649b302f1be5d966657b70207c107d218be450f"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227505_Counts-32419-d25h_5pct_imacs-Rep3.tsv.gz",
+    "size_bytes": 1886678,
+    "sha256": "e1dd0d89b491add9b7b97f47b80d4ae580e3f361aca616ffde4517b1da078466"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227505_PseudoBulk-log2CPM-32419.d25h_5pct_imacs-Rep3.tsv.gz",
+    "size_bytes": 13293,
+    "sha256": "ff7ecea64bdd82ac48bed16e3b45c1252ad6ee44fab70a0260a6f9450f7b7a62"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227506_CellClusters-32419.d25h_5pct_imacs-Rep4.tsv.gz",
+    "size_bytes": 60732,
+    "sha256": "9172e6ec1a92d9417cb7e3dc66a99d7d42f30f42f2ca241d78e12c6fba4b3c29"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227506_Cells-32419-d25h_5pct_imacs-Rep4.tsv.gz",
+    "size_bytes": 194963,
+    "sha256": "a24fa264511d0e5430e5be51cb7a7fd3fe1ddf3ca25e23e32d5967e209b31d10"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227506_Counts-32419-d25h_5pct_imacs-Rep4.tsv.gz",
+    "size_bytes": 1105400,
+    "sha256": "c10bf1c927e96fab5f21184af56d5427d27f5ca8b45cf0907d1383d9beb38c14"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227506_PseudoBulk-log2CPM-32419.d25h_5pct_imacs-Rep4.tsv.gz",
+    "size_bytes": 12740,
+    "sha256": "13f65b1cf313aef1ef1fea50caa891e944ac3ebfdbe10a05b62b083e02c1f3f6"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227507_CellClusters-32419.d25n_5pct_imacs-Rep1.tsv.gz",
+    "size_bytes": 135701,
+    "sha256": "66620dca051fe434bb146ac7cc4a91d279aa36b77756562962eb1795ea687c1b"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227507_Cells-32419-d25n_5pct_imacs-Rep1.tsv.gz",
+    "size_bytes": 409279,
+    "sha256": "8093c5843a0ec5e55be70f0591dee5633a3f565fb452f40be05b2425694ea78c"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227507_Counts-32419-d25n_5pct_imacs-Rep1.tsv.gz",
+    "size_bytes": 3075467,
+    "sha256": "e73ca09454b6a88210fed4df43243f0b28537685b603fdb55447060ad80f6f2a"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227507_PseudoBulk-log2CPM-32419.d25n_5pct_imacs-Rep1.tsv.gz",
+    "size_bytes": 14053,
+    "sha256": "ddd2798cd30793d5941bc17e51b3f3acb6ffa0be7e067660b9e40f3c3df6d80c"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227508_CellClusters-32419.d25n_5pct_imacs-Rep2.tsv.gz",
+    "size_bytes": 254163,
+    "sha256": "810e1ad0b9ba8589d1fcc1597c31ad31a8d54cf0a97862b0091f94561ea33fca"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227508_Cells-32419-d25n_5pct_imacs-Rep2.tsv.gz",
+    "size_bytes": 813455,
+    "sha256": "667577d39cb6a20aa8a247d584ea7a9ebedbb80f5856445782004436d14f6e5a"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227508_Counts-32419-d25n_5pct_imacs-Rep2.tsv.gz",
+    "size_bytes": 5615227,
+    "sha256": "43e6da5847acb7605e9a931404c22162f8ea278992a7436aa31a738be8f91a53"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227508_PseudoBulk-log2CPM-32419.d25n_5pct_imacs-Rep2.tsv.gz",
+    "size_bytes": 14973,
+    "sha256": "ffe4147505379f48eadcf6e4987aa922471a27482d1e9d957e9670e3559cf8d6"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227509_CellClusters-32419.d25n_5pct_imacs-Rep3.tsv.gz",
+    "size_bytes": 254310,
+    "sha256": "eefffc546bcdc25fb8a4fccdd3b4f0fc6d8ef0f932c51d31cfadd9a0db74bb21"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227509_Cells-32419-d25n_5pct_imacs-Rep3.tsv.gz",
+    "size_bytes": 756187,
+    "sha256": "72f00e4b52c90d0c157d24d5a4f048d6b0c16f8af96d1b76e5558eddf28b8156"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227509_Counts-32419-d25n_5pct_imacs-Rep3.tsv.gz",
+    "size_bytes": 5903053,
+    "sha256": "46a1e90e5d692082e2da309c640b1fbd445af85a6b8ee564b7a75ce80b7f738f"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227509_PseudoBulk-log2CPM-32419.d25n_5pct_imacs-Rep3.tsv.gz",
+    "size_bytes": 15082,
+    "sha256": "e9a0410824f7b3e52977544d5d3e12e1ecc5afc5d9d33d174876229d10e6ad0f"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227510_CellClusters-32419.d25n_5pct_imacs-Rep4.tsv.gz",
+    "size_bytes": 62488,
+    "sha256": "c5207e16bff0d539c2906a64fd162a2388f6eb88d2ac215ff47d43845c032109"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227510_Cells-32419-d25n_5pct_imacs-Rep4.tsv.gz",
+    "size_bytes": 195191,
+    "sha256": "b0a27feec3c6798e4bc6807a8eaaecf5c63a20279e3432dc6e1a12f633ee09aa"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227510_Counts-32419-d25n_5pct_imacs-Rep4.tsv.gz",
+    "size_bytes": 1378943,
+    "sha256": "08eeb4cc81591528103c2d828bbe5600e09d1180781d0a76f6cc84f0f92f87ad"
+  },
+  {
+    "rel_path": "data\\geo\\GSE307588\\extracted_tables\\GSM9227510_PseudoBulk-log2CPM-32419.d25n_5pct_imacs-Rep4.tsv.gz",
+    "size_bytes": 13054,
+    "sha256": "3220e8e2f56f380608cc1c5a8c07313b2b58cdffd3e8b8623989c7203631c148"
+  }
+]

@@ -1,0 +1,17 @@
+Check,Status,Evidence
+Immutable backup v048 verified (Master v5.0 & Microenv v4.6 preserved),PASS,5/5 SHA-256 verified
+Official pathway/EV/decoupler DB SHA-256 manifest,PASS,21/21 files verified (bad=0)
+custom_renal_ev_v1 GMT SHA-256 manifest,PASS,"16/16 GMTs, 78 sets"
+Strict Homo sapiens-only database manifest,PASS,mouse_hits=[]
+All 12 modality-separated DE contrasts loaded w/ own BG universe,PASS,"RNA=8, WholeCellProt=2, EVProt=1"
+"Multi-database GSEA (H, BioCarta, KEGG, Reactome, WP, C7, C8, PC2, custom)",PASS,"Hallmark=588 rows, multi-DB=34101 rows"
+Tested-background ORA (zero hit pre-filter; RNA/Prot/EV separate),PASS,"tests=70046, FDR<0.05=411; EnrichmentMap edges=39"
+"Sample-level ssGSEA (GSE139061 age+sex-adj, PXD040812, PXD027142 separate)",PASS,GSE139061 FDR<0.05=1/48
+decoupler PROGENy + CollecTRI + DoRothEA A-C executed,PASS,"PROGENy=14, CollecTRI=743, DoRothEA=296"
+GSE307588 Xenium AUCell cell-level scoring (organoid-level stats),PASS,"organoids=25, total_cells=835,557, panel_sets=50"
+EV cargo annotation strictly separated from biogenesis (Vesiclepedia/ExoCarta),PASS,"VP5.1_hs=2830/2902, KidneyUrine=2657, ExoCarta_Top100=98/100, Biogenesis=332"
+"Ward co-expression modules (GSE139061 PC-like, age+sex-adj)",PASS,"modules=8, AKI_FDR05=2"
+ExoRBase blood exosomal RNA & miRTissueAtlas2 integration,NOT_VERIFIED,Not integrated locally (blood RNA / tissue miRNA reference outside current EV proteome run)
+EV-TRACK methodological quality score lookup,NOT_VERIFIED,Requires per-study EV-TRACK IDs & wet-lab metadata (NTA/TEM/particle-to-protein absent locally)
+"R-only tools (R/GSVA, fgsea, UCell, WGCNA, Cytoscape GUI)",NOT_VERIFIED,Python-native equivalents run + EnrichmentMap TSVs exported for Cytoscape import
+Causal pathway activation / EV-mediated communication proof,NOT_VERIFIED,Computational enrichment & prior-based activity inference ≠ causal activation
