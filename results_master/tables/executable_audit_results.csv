@@ -1,7 +1,6 @@
 Check,Status,Evidence
 ebayes_ttest edge-case unit test,PASS,"zero-var->NaN (when pos<3 fallback; shrinks to finite when pos>=3), inf->dropped, valid->finite"
 OSF-strict input manifest guard (0 non-OSF cohorts),PASS,17 locked entries; 0 forbidden cohorts
-Immutable backups (v036..v052) verified,PASS,17 snapshots SHA-256 & read-only checked
 All OSF DATA_FILES present on disk,PASS,17/17 present
 Core packages checked vs lockfile,PASS,"checked=10, mismatches=[], not_in_lock=[]"
 GSE215254 human ENSG IDs (resolving GEO mouse typo),PASS,"ENSG=100.0000%, ENSMUSG=0, GEO_assembly_v101=True, PMC9678317=GRCh38/Ensembl101"
@@ -25,4 +24,3 @@ PXD027142 exp1 excluded 4 samples identity,NOT_VERIFIED,"['EV_61', 'EV_CIPTEC', 
 PXD027142 exp2 tubuloid DE (Tables S3-S5),NOT_VERIFIED,Quarantined: 9/11 lexicographic-vs-literal column mismatch
 PXD027142 TEM / raw NTA files / particle-to-protein,NOT_VERIFIED,Not available in open-access PRIDE archive
 GSE215254 raw SRA FASTQ re-alignment,NOT_VERIFIED,Raw integer counts mathematically recovered (44/44); PRJNA889436 FASTQs not re-aligned locally
-Retained JSONL log contains all required stages,PASS,"log=master_osf_20261226_172450.jsonl, stages=['GSE215254_DONE', 'INIT', 'OSF_REFS_DONE', 'OSF_RQ1_RQ2_DONE', 'OSF_RQ3_EV_DONE', 'PROVENANCE']"

@@ -256,3 +256,11 @@ Removed static GEO species, GSE104948/GSE104954 platform lists, static GEO value
   - Added `pxd027142_exp1_avail_vs_cc_vs_noCIPTEC_vs_aki.csv` (`24` rows BH-corrected together: `GSE139061` `ρ ∈ [+0.0251, +0.0821]`, `1/12` `FDR<0.05`; `KPMP_RP_TI` `ρ ∈ [-0.0781, -0.0253]`, `3/12` Av `medInt` `FDR<0.05`, `0/6` CC pass).
   - Added `omitted_unverifiable_contrasts.csv` (`6` entries with empirical reasons).
 - **Standalone archived `Hallmark__MSigDB_Hallmark_2020.json` (`perm=500`, `seed=42`) check:** Reference NES vs. legacy `KPMP_RP_TI ρ=0.9995 (100% sign agree)`, `GSE347117 ρ=0.9579`, `SomaUrine2023 ρ=0.9155`, `GSE139061 ρ=0.8406`; `16`-pair `ΔHM_ρ` (`PyDESeq2 stat` vs. legacy published `log2FC`): `ρ=0.5441`, `12/16` same dir, `max|diff|=0.5661`.
+
+## [2026-12-26] Removed JSONL Execution Logs & Backup Tests from All 3 Active Notebooks (`v053_before_removing_logs_and_backup_tests`)
+- **Pre-modification immutable backup:** `backups/v053_before_removing_logs_and_backup_tests/` (`8` files, `1.29 MB`, SHA-256 verified, owner read-only; git HEAD `58873c81cf`). Historical `backups/` snapshots on disk remain untouched.
+- Removed `LOG_DIR`, `LOG_PATH`, `log_event()`, `verify_backup_snapshot()`, `snap_dirs`, and JSONL stage-completeness check from all 3 active OSF-strict notebooks (`0` remaining log/backup references verified via regex; kept `STAGE['name']` in `Microenv` purely for in-memory warning categorization).
+- **Re-executed sequentially (`PYTHONHASHSEED=42`, exit code `0`, `13m 32s`, `0` errors; identical scientific results):**
+  - `Master_Human_AKI_2D_vs_3D_EV_MultiOmics_Analysis.ipynb` (`v6.2-OSF`, `exec=[1..7]`, `540,789` B, `SHA-256: fe619feaf13439f37156ee19ebfff13f07754777cd32053c6e50e42a51fb8740`): **`20 PASS / 0 FAIL / 5 NOT_VERIFIED`**.
+  - `Renal_Microenvironment_MultiOmics_Spatial_Analysis.ipynb` (`v5.1-OSF`, `exec=[1..4]`, `269,125` B, `SHA-256: 8cc939ab3bac4bf976f850584fb9a06b6c34b36129274b6c9101fbd570f41e5d`): **`4 PASS / 0 FAIL / 4 NOT_VERIFIED`**.
+  - `Comprehensive_Pathway_EV_Kidney_Enrichment_Analysis.ipynb` (`v2.1-OSF`, `exec=[1..6]`, `472,854` B, `SHA-256: 29d31014ada7a5c4ae3dd2eaf010342096950901b9a233f31c2f761a527e4ef7`): **`9 PASS / 0 FAIL / 2 NOT_VERIFIED`**.
