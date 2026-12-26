@@ -1,37 +1,35 @@
-# Human AKI & Kidney EV Analysis (2D vs. 3D Models)
+# Human AKI & Kidney EV Analysis (2D vs. 3D Models) — OSF-Strict Pipeline
 
-Analysis repository for evaluating controlled 2D vs. 3D human kidney models, EV-modulated tubuloids, and human *in vivo* AKI references.
+Strict OSF-registered analysis repository evaluating controlled 2D vs. 3D human proximal-tubule injury (`GSE215254`), human *in vivo* AKI references (`GSE139061`, `KPMP` regional proteomics v2 TI, `KPMP` SomaScan urine 2023), a WT male `HK-2` LPS comparator (`GSE347117`), and exploratory EV proteomics (`PXD027142 exp1` via `PMC9284832` **Supplementary Table S2**).
 
-## Main Selected Datasets (`6` Core *Homo sapiens* Cohorts)
+## Active OSF-Strict Datasets (`6` Registered *Homo sapiens* Cohorts Only)
 
-| Dataset | Model / Role | Modality & Size | Access Link | Local Path |
-| :--- | :--- | :--- | :--- | :--- |
-| **GSE215254** *(Main 2D vs. 3D backbone)* | Controlled 2D vs. 3D proximal tubule (`RPTEC-TERT1`, cisplatin/cadmium) | Bulk RNA-seq (`GPL15433`), `44` samples | [GEO GSE215254](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE215254) | [`data/geo/GSE215254`](data/geo/GSE215254) |
-| **PXD040812** | 3D kidney organoids (TNFα inflammatory injury) | DIA proteomics, `36` samples (`10,163` proteins) | [PRIDE PXD040812](https://www.ebi.ac.uk/pride/archive/projects/PXD040812) | [`data/nephro/PXD040812`](data/nephro/PXD040812) |
-| **KPMP** | Human *in vivo* AKI & reference tissue/biofluid atlas | Open-access clinical (`973` participants: `118` AKI / `129` HRT), regional proteomics v2 (`KPMP_RP_TI`: `13` AKI vs `10` HRT), SomaScan 7k, MSD urine | [KPMP Atlas](https://atlas.kpmp.org/repository/) | [`data/KPMP`](data/KPMP) *(large files cataloged in [`kpmp_download_manifest.json`](data/KPMP/kpmp_download_manifest.json))* |
-| **GSE139061** | Human *in vivo* native kidney biopsies (AKI anchor) | Bulk RNA-seq (`GPL20301`), `48` samples (`39` AKI vs `9` reference) | [GEO GSE139061](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139061) | [`data/geo/GSE139061`](data/geo/GSE139061) |
-| **GSE347117** | Sepsis-related tubular stimulus (WT `HK-2`, LPS vs. vehicle) | Bulk RNA-seq (`GPL24676`), `20` samples (`10` LPS vs `10` control) | [GEO GSE347117](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE347117) | [`data/geo/GSE347117`](data/geo/GSE347117) |
-| **PXD027142** | 3D tubuloids + renal cell-derived EVs (supporting EV context) | DDA proteomics (`exp1`: `12` samples, `2,912` proteins, `log2 0→NaN`; `exp2`: `11` samples, `4,277` proteins) | [PRIDE PXD027142](https://www.ebi.ac.uk/pride/archive/projects/PXD027142) | [`data/nephro/PXD027142`](data/nephro/PXD027142) |
+| # | Dataset | Role (OSF Framing) | Modality, Size & Key Caveats | Access Link | Local Path |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **`GSE215254`** | **Primary (RQ1)** — 2D vs. 3D `RPTEC-TERT1` (cisplatin/cadmium at `0h`, `4h`, `48h`) | Bulk RNA-seq (`QuantSeq 3'`), `44` samples; exact integer raw counts recovered (`44/44`); GEO `"mouse reference"` confirmed copy-paste typo (`PMC9678317`: `Ensembl v101`/`GRCh38`). `4` QC outliers (`48hr_cisplatin_2D_replicate1_46` drives `48hr_cisplatin` `PyDESeq2` interaction `3 → 0` when dropped; `48hr_cadmium_3D_replicate3_62` drives `48hr_cadmium` `12 → 0`). | [GEO GSE215254](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE215254) | [`data/geo/GSE215254`](data/geo/GSE215254) |
+| 2 | **`GSE139061`** | **Human AKI reference** — native biopsies | Bulk RNA-seq (`GPL20301`), `48` samples: `39` AKI vs. **`9` reference nephrectomies** *(not living donors)*; uppercase deduped `20,139` genes; severe AKI zero-inflation (`AKI17=61.9%`, `AKI34=50.5%`) drives `12×` EB-vs-Welch split (`183` vs. `2,233`). | [GEO GSE139061](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139061) | [`data/geo/GSE139061`](data/geo/GSE139061) |
+| 3 | **`GSE347117`** | **Comparator** — WT **male** `HK-2` (`Ryan et al. 1994`) LPS vs. control | Bulk RNA-seq (`GPL24676`), `20` samples (`10` LPS vs. `10` Ctrl); `6,250` HGNC `FDR<0.05`. Exact LPS dose/duration omitted on GEO; endotoxin ≠ polymicrobial sepsis-AKI. | [GEO GSE347117](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE347117) | [`data/geo/GSE347117`](data/geo/GSE347117) |
+| 4 | **`KPMP` regional proteomics v2 (`TI`)** | **Human AKI reference** — tubulointerstitial (`AKI.vs.HRT.in.TI`) | `8,943` accessions → `8,646` unique genes (**`288` unique `FDR<0.05`**; `5.67%` rank ties). Strict `TI` (`n=23`, `chi2=5.04, p=0.169`): donor pseudoreplication (`HRT`: `10` cols from **`5`** donors `NK1–NK5`; `AKI`: `13` cols from **`12`** donors). | [KPMP Atlas](https://atlas.kpmp.org/repository/) | [`data/KPMP/regional_proteomics`](data/KPMP/regional_proteomics) |
+| 5 | **`KPMP` SomaScan urine 2023** | **Urine reference (RQ2)** — source & QC verified locally | `ANMLNormalized`, fixed `75 µg` total-protein input (**zero urinary creatinine normalization!**). `28` AKI (`23M/5F`, `82%` male) vs. `16` HRT (`7M/9F`, `44%` male); `6,011` gene-aggregated features (`1,652` `FDR<0.05`). Plasma layers strictly excluded. | [KPMP Atlas](https://atlas.kpmp.org/repository/) | [`data/KPMP/biomarkers_somascan`](data/KPMP/biomarkers_somascan) |
+| 6 | **`PXD027142 exp1`** | **Exploratory EV only (RQ3)** — `EV-OAT1` vs. `CTRL` (`EV-14.4`) | Coarse `100 kDa` UF DDA proteomics (`12` samples; `4` excluded by Table S2). Reproduced to machine precision (`diff_err=3.07e-14`; sole `q<0.05` hit **`STAG2`/`Q8N3U4`** nuclear cohesin — *not* canonical EV cargo; raw `SLC22A6` exclusive to `EV-OAT1` `4/4`, `LFQ=0`). `APOA1` quantified `1/8` raw INT vs. `0/8` LFQ. Replicate/pooling **unresolved**; **`exp2` quarantined** (`9/11` column mismatch). | [PRIDE PXD027142](https://www.ebi.ac.uk/pride/archive/projects/PXD027142) | [`data/nephro/PXD027142`](data/nephro/PXD027142) |
 
-*Note: Open-access KPMP and `GSE139061` do not provide explicit sepsis-AKI labels, and no replicated open-access 2D vs. 3D isolated kidney EV omics dataset is currently available. For `PXD027142`, literal MaxQuant zeros (`52.16%`) were converted `0→NaN` (`log2`) with `EV_CIPTEC` and complete-case sensitivity tables; `PMC9284832` Tables S2–S5 note that `exp1` is `EV-OAT1` vs. `EV-14.4` cargo while `exp2` is the tubuloid treatment experiment.*
+*(Non-OSF cohorts — `PXD040812`, `GSE278562`, `GSE252055`, `GSE211785`, `GSE307588`, `GSE197272`, `KPMP Metabolon Plasma`, `KPMP SomaScan Plasma`, `KPMP MSD Urine`, and `KPMP Bulk RNA` — are **strictly excluded** from the active pipeline; prior mixed-dataset runs are archived in [`archive/deprecated_pre_osf_strict_v5_1/`](archive/deprecated_pre_osf_strict_v5_1/).)*
 
-## Notebooks (Google Colab Links)
+## Active OSF-Strict Notebooks (Run in Order)
 
-| # | Notebook | Purpose | Open in Colab |
-| :---: | :--- | :--- | :--- |
-| 1 | [`KPMP_Atlas_Basic_EDA.ipynb`](notebooks/KPMP_Atlas_Basic_EDA.ipynb) | KPMP open-access atlas EDA | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shubhamkjha369/EV_2D_vs_3D/blob/main/notebooks/KPMP_Atlas_Basic_EDA.ipynb) |
-| 2 | [`KPMP_Only_MultiOmics_Concordance.ipynb`](notebooks/KPMP_Only_MultiOmics_Concordance.ipynb) | KPMP-only cross-omics concordance | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shubhamkjha369/EV_2D_vs_3D/blob/main/notebooks/KPMP_Only_MultiOmics_Concordance.ipynb) |
-| 3 | [`Human_AKI_EV_EDA_Missingness_Joining_Concordance.ipynb`](notebooks/Human_AKI_EV_EDA_Missingness_Joining_Concordance.ipynb) | 17-dataset master EDA, missingness/MNAR & `PXD027142` fixed DE | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shubhamkjha369/EV_2D_vs_3D/blob/main/notebooks/Human_AKI_EV_EDA_Missingness_Joining_Concordance.ipynb) |
-| 4 | [`KPMP_EV_Organoid_Signature_Pathway_Concordance.ipynb`](notebooks/KPMP_EV_Organoid_Signature_Pathway_Concordance.ipynb) | Multi-model EV/organoid vs. KPMP & `GSE139061` concordance *(includes `PXD027142` sensitivity cohorts)* | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shubhamkjha369/EV_2D_vs_3D/blob/main/notebooks/KPMP_EV_Organoid_Signature_Pathway_Concordance.ipynb) |
-| 5 | [`GSE215254_2D_vs_3D_RPTEC_TERT1_EDA_DE_Pathways.ipynb`](notebooks/GSE215254_2D_vs_3D_RPTEC_TERT1_EDA_DE_Pathways.ipynb) | `GSE215254` 2D vs. 3D EDA, differential expression & pathway analysis | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shubhamkjha369/EV_2D_vs_3D/blob/main/notebooks/GSE215254_2D_vs_3D_RPTEC_TERT1_EDA_DE_Pathways.ipynb) |
-| 6 | [`GSE215254_2D_vs_3D_vs_Human_AKI_Benchmark.ipynb`](notebooks/GSE215254_2D_vs_3D_vs_Human_AKI_Benchmark.ipynb) | `GSE215254` benchmarked against `GSE139061`, `KPMP_RP_TI`, `KPMP_SomaUrine2023` & `GSE347117` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shubhamkjha369/EV_2D_vs_3D/blob/main/notebooks/GSE215254_2D_vs_3D_vs_Human_AKI_Benchmark.ipynb) |
+| Order | Notebook | Version | Purpose & Audit Status |
+| :---: | :--- | :---: | :--- |
+| 1 | [`Master_Human_AKI_2D_vs_3D_EV_MultiOmics_Analysis.ipynb`](notebooks/Master_Human_AKI_2D_vs_3D_EV_MultiOmics_Analysis.ipynb) | `v6.1-OSF` | OSF #1–#6 ingestion, `GSE215254` raw recovery & outlier-drop sensitivities, RQ1 (`16` Williams comparisons, no overall superiority test), RQ2 (legacy `NB6` reproduction), RQ3 (Table S2 EV audit, `MISEV2023` Cat 3 vs. Cat 4), FDR-gated `KG v2` (`67` nodes, `124` edges). **`21 PASS / 0 FAIL / 5 NOT_VERIFIED`**. |
+| 2 | [`Renal_Microenvironment_MultiOmics_Spatial_Analysis.ipynb`](notebooks/Renal_Microenvironment_MultiOmics_Spatial_Analysis.ipynb) | `v5.1-OSF` | Exploratory non-spatial OSF-only subset: `GSE139061` pc-like bulk NMF (Hungarian stability audit; `0/5` `FDR<0.05`), within-sample Hallmark, `OmniPath` Table S2 EV-ligand → OSF-receptor axis (`det_prot=2,256`, `true_lig=161`, `rec_total=353`, `perm_P=0.299`). Single-cell/spatial/`miRTalk`/ODE excluded (`NOT_VERIFIED`). **`4 PASS / 0 FAIL / 4 NOT_VERIFIED`**. |
+| 3 | [`Comprehensive_Pathway_EV_Kidney_Enrichment_Analysis.ipynb`](notebooks/Comprehensive_Pathway_EV_Kidney_Enrichment_Analysis.ipynb) | `v2.1-OSF` | Multi-DB GSEA (`perm=1,000` everywhere, `39,840` rows, `0` `C8_Kidney` or word-boundary `ADRENAL` sets), `RQ2` Hallmark (`50/50` matched), non-overlapping descriptive `TFI`, tested-BG ORA (`99,653` tests, `1,318` `FDR<0.05`), standard Cytoscape EnrichmentMap TSVs (`66` / `72` unique nodes), bottom-sentinel `ssGSEA` (`AKI_NRF2_KEAP1_WP` `FDR=0.075`), per-contrast non-`NaN` `decoupler`, sign-anchored Ward modules, EV cargo vs. pure biogenesis vs. mixed lumen. **`9 PASS / 0 FAIL / 2 NOT_VERIFIED`**. |
 
-*All 6 notebooks are standalone (zero local `.py` helper imports). Run in the numbered order above if regenerating downstream exported tables.*
+*Legacy pre-OSF EDA notebooks are preserved untouched under [`notebooks/EDA/`](notebooks/EDA/).*
 
-## Re-running in Google Colab
+## Re-running Locally
 
-```bash
-!git lfs install
-!git clone https://github.com/shubhamkjha369/EV_2D_vs_3D.git
-%cd EV_2D_vs_3D
+```powershell
+$env:PYTHONHASHSEED = "42"
+.venv\Scripts\python.exe -m jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=ev-analysis-venv "notebooks\<notebook>.ipynb"
 ```
+
+*Run strictly in the order `1 → 2 → 3` (notebooks `2` and `3` consume fresh outputs written by `Master v6.1-OSF`). Immutable recovery snapshots live under `backups/` (`v001`–`v051`, read-only).*

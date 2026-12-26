@@ -1,7 +1,8 @@
 Check,Status,Evidence
-OSF-strict upstream artifacts & OmniPath verified,PASS,15 fresh OSF files; 0 non-OSF cohorts; OmniPath SHA=ce25e7c3bd
-GSE139061 pc-like bulk NMF (Hungarian + BH FDR),PASS,"k=5, stab=0.793, AKI_FDR05=0/5"
-OmniPath OSF-only EV-ligand -> receptor axis (Table S2),PASS,"EV_ligs=2256, pairs=876, unique_receptors=156, g21_inter_OP=2"
+OSF-strict inputs present & 0 non-OSF leaks,PASS,"17/17 files, leaks=0"
+MSigDB Hallmark SHA-256 matches official manifest,PASS,"sha256=56bba1300555, match=True"
+GSE139061 NMF convergence & per-factor stability audit,PASS,"converged=True, mean_stab=0.766, min_fac_stab=0.366, AKI_FDR05=0/5"
+OmniPath OSF-only EV-ligand axis (true ligand/receptor counts + perm check),PASS,"det_prot=2256, true_lig=161, rec_total=353, dual_rec=156, dual_FDR05=0, perm_P=0.299"
 Single-cell / snRNA-seq deconvolution of GSE139061,NOT_VERIFIED,Zero single-cell datasets inside OSF protocol (GSE211785 excluded)
 "Spatial niche, neighbourhood & Moran I analysis",NOT_VERIFIED,Zero spatial datasets inside OSF protocol (GSE211785 CosMx & GSE307588 Xenium excluded)
 miRTalk EV-miRNA communication,NOT_VERIFIED,Zero EV miRNA-seq datasets inside OSF protocol (GSE197272 excluded)

@@ -1,27 +1,27 @@
 Check,Status,Evidence
-ebayes_ttest edge-case unit test,PASS,"zero-var->NaN, inf->dropped, valid->finite"
+ebayes_ttest edge-case unit test,PASS,"zero-var->NaN (when pos<3 fallback; shrinks to finite when pos>=3), inf->dropped, valid->finite"
 OSF-strict input manifest guard (0 non-OSF cohorts),PASS,17 locked entries; 0 forbidden cohorts
-Immutable backups (v036..v050) verified,PASS,15 snapshots SHA-256 & read-only checked
+Immutable backups (v036..v051) verified,PASS,16 snapshots SHA-256 & read-only checked
 All OSF DATA_FILES present on disk,PASS,17/17 present
 Core packages checked vs lockfile,PASS,"checked=10, mismatches=[], not_in_lock=[]"
 GSE215254 human ENSG IDs (resolving GEO mouse typo),PASS,"ENSG=100.0000%, ENSMUSG=0, GEO_assembly_v101=True, PMC9678317=GRCh38/Ensembl101"
 GSE215254 44-sample design & 0h vehicle-only,PASS,"{('0hr', 'control', '2D'): 4, ('0hr', 'control', '3D'): 4, ('48hr', 'cadmium', '2D'): 3, ('48hr', 'cadmium', '3D'): 3, ('48hr', 'cisplatin', '2D'): 3, ('48hr', 'cisplatin', '3D'): 3, ('48hr', 'control', '2D'): 3, ('48hr', 'control', '3D'): 3, ('4hr', 'cadmium', '2D'): 3, ('4hr', 'cadmium', '3D'): 3, ('4hr', 'cisplatin', '2D'): 3, ('4hr', 'cisplatin', '3D'): 3, ('4hr', 'control', '2D'): 3, ('4hr', 'control', '3D'): 3}"
 GSE215254 exact raw integer count recovery (44/44),PASS,"min_int_frac=1.000000, max_err=5.36e-09, SF_ratio_CV=1.01e-15"
 GSE215254 PyDESeq2 recovered raw matches published DESeq2,PASS,min_rho_BM20_nz=0.9997
-GSE215254 PyDESeq2 interaction & power audit executed,PASS,"48h_cisp=3, 48h_cd=12, dim:48hr=1999"
-GSE139061 48/48 match + age/sex OLS & unadj EB,PASS,"cond=57.0, adj_FDR05=385, unadj_FDR05=183"
+"GSE215254 PyDESeq2 interaction, outlier-drop sensitivity & power audit",PASS,"48h_cisp=3 (drop_rep1_46=0), 48h_cd=12, dim:48hr=1999"
+GSE139061 48/48 match + uppercase dedup + age/sex OLS & EB/Welch,PASS,"unique_UPPER=20139, cond=57.0, adj_FDR05=385, unadj_EB=183, Welch=2233"
 GSE347117 exact 20/20 bijection + PyDESeq2,PASS,"Control=10, LPS=10, HGNC_FDR05=6250"
-KPMP_RP_TI_off loaded & tie rate audited,PASS,"n=8646, FDR05=288, ties=490"
+"KPMP_RP_TI_off loaded, strict TI batch x disease & donor audit",PASS,"unique=8646, FDR05=288, ties=490, TI_n=23, chi2=5.04(p=0.169), uniq_donors(AKI=12/13, HRT=5/10)"
 KPMP_SomaUrine2023 source & QC verified (OSF gate resolved),PASS,"AKI=28, HRT=16, geneAgg=6011, FDR05=1652 (plasma excluded)"
-"OSF RQ1 (16 Williams comparisons, both LFC sources)",PASS,"pub_3D>2D=9/16, py_3D>2D=8/16 (no superiority test)"
-OSF RQ2 legacy NB6 delta_rho reproduction audit,PASS,"rho(legacy, fresh)=0.9676, same_dir=14/16, max|diff|=0.0227"
+"OSF RQ1 (16 Williams comparisons, both LFC sources)",PASS,"pub_3D>2D=9/16, py_3D>2D=8/16, min_n=5341 (no superiority test)"
+OSF RQ2 legacy NB6 delta_rho reproduction audit,PASS,"rho(legacy, fresh)=0.9676, same_dir=14/16, max|diff|=0.0212"
 PXD027142 Table S2 reproduced to machine precision,PASS,"col_err=2.79e-06, diff_err=3.07e-14, q05_hits=1, site_only_kept_by_Perseus=65"
 PXD027142 SLC22A6 (OAT1) matches Table S2 EV-OAT1 exactly,PASS,"raw_INT_pos=['EV_55', 'EV_57_58', 'OAT1_26', 'OAT1_27'], LFQ_pos=[]"
-OSF RQ3 exploratory PXD027142 Table S2 concordance,PASS,"FDR<0.05=2/8, max|rho|=0.0771"
-OSF KG v2 schema & EXACT JSON↔GraphML round-trip,PASS,"nodes=59, edges=159, exact_rt=True, non_OSF_nodes=0"
+OSF RQ3 exploratory PXD027142 Table S2 concordance,PASS,"FDR<0.05=2/8, max|rho|=0.0771, STAG2_nonEV_caveat=flagged"
+OSF KG v2 FDR-gated schema & EXACT JSON↔GraphML round-trip,PASS,"nodes=67, FDR05_edges=124, skipped_nonFDR=59, exact_rt=True, non_OSF_nodes=0"
 PXD027142 exp1 replicate vs pooled status,NOT_VERIFIED,"Public PMC9284832/PRIDE lack SDRF, passage/donor metadata, and timestamps; EV_57_58 suggestive of pooling"
 PXD027142 exp1 excluded 4 samples identity,NOT_VERIFIED,"['EV_61', 'EV_CIPTEC', 'OAT1_32', 'OAT1_36'] absent from Table S2; require author confirmation"
 PXD027142 exp2 tubuloid DE (Tables S3-S5),NOT_VERIFIED,Quarantined: 9/11 lexicographic-vs-literal column mismatch
 PXD027142 TEM / raw NTA files / particle-to-protein,NOT_VERIFIED,Not available in open-access PRIDE archive
 GSE215254 raw SRA FASTQ re-alignment,NOT_VERIFIED,Raw integer counts mathematically recovered (44/44); PRJNA889436 FASTQs not re-aligned locally
-Retained JSONL log contains all required stages,PASS,"log=master_osf_20261226_120115.jsonl, stages=['GSE215254_DONE', 'INIT', 'OSF_REFS_DONE', 'OSF_RQ1_RQ2_DONE', 'OSF_RQ3_EV_DONE', 'PROVENANCE']"
+Retained JSONL log contains all required stages,PASS,"log=master_osf_20261226_144615.jsonl, stages=['GSE215254_DONE', 'INIT', 'OSF_REFS_DONE', 'OSF_RQ1_RQ2_DONE', 'OSF_RQ3_EV_DONE', 'PROVENANCE']"
