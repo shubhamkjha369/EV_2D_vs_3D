@@ -1,16 +1,8 @@
 Check,Status,Evidence
-Frozen v4.2 Master Notebook UNCHANGED,PASS,sha256=bf70eabaed3386b8... match=True
-Immutable backup v043 intact,PASS,3/3 SHA-256 verified
-Immutable backup v044 intact,PASS,4/4 SHA-256 verified
-Immutable backup v045 intact,PASS,3/3 SHA-256 verified
-Immutable backup v046 intact,PASS,6/6 SHA-256 verified
-GSE139061 pc-like bulk NMF (Hungarian + BH FDR),PASS,"k=5, hungarian_stab=0.793, AKI_FDR<0.05=0/5"
-GSE211785 patient-level CLR DA + age/sex OLS,PASS,"samples=65, tests=121, MWU_FDR05=0, OLS_FDR05=2"
-GSE211785 CosMx full-slide tree + niches + NMF,PASS,"QC_pass=462,585, k_niches=11, sp_stab=0.911, max_I=0.247"
-GSE307588 extracted spatial tables (25/25 each),PASS,"PB=25, Cells=25, Cl=25, Counts=25 (Molecules skipped)"
-GSE307588 25/25 Counts cell-level Moran I (0 NaN),PASS,"organoids=25/25, genes=380, joined=835,557, top=EPCAM (0.521)"
-"OmniPath LR (HK2844-matched, 13 cts) + EV cargo",PASS,"OmniPath_rows=6658, unique_LR=6555, HK2844_LR=468, EV_lig→rec=350"
-miRTalk EV-miRNA communication,NOT_VERIFIED,"GSE197272 urinary EV miRNA-seq PRESENT locally (234 loci x 20 samples, 82.7% missing); miRTalk R pipeline/target-DB not executed"
-Mechanistic ODE/PDE empirical parameter fitting,NOT_VERIFIED,Verified 0 local kinetic/NTA/TEM/pO2 files — unidentifiable from snapshots alone
-CosMx slide count == 2 (n=1 Healthy vs n=1 Disease),PASS,"slides=['HK2844', 'HK3039']; descriptive & permutation only"
-Frozen v4.2 Master Notebook UNCHANGED at run end,PASS,sha256=bf70eabaed3386b8... match=True
+OSF-strict upstream artifacts & OmniPath verified,PASS,15 fresh OSF files; 0 non-OSF cohorts; OmniPath SHA=ce25e7c3bd
+GSE139061 pc-like bulk NMF (Hungarian + BH FDR),PASS,"k=5, stab=0.793, AKI_FDR05=0/5"
+OmniPath OSF-only EV-ligand -> receptor axis (Table S2),PASS,"EV_ligs=2256, pairs=876, unique_receptors=156, g21_inter_OP=2"
+Single-cell / snRNA-seq deconvolution of GSE139061,NOT_VERIFIED,Zero single-cell datasets inside OSF protocol (GSE211785 excluded)
+"Spatial niche, neighbourhood & Moran I analysis",NOT_VERIFIED,Zero spatial datasets inside OSF protocol (GSE211785 CosMx & GSE307588 Xenium excluded)
+miRTalk EV-miRNA communication,NOT_VERIFIED,Zero EV miRNA-seq datasets inside OSF protocol (GSE197272 excluded)
+Mechanistic ODE / PDE kinetic fitting,NOT_VERIFIED,Zero longitudinal NTA/TEM/pO2 kinetic time-series files inside OSF scope

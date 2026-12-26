@@ -1,43 +1,27 @@
 Check,Status,Evidence
-ebayes_ttest edge-case unit test (zero-var/NaN/inf),PASS,inf->NaN; zvar(5v4)->t_mod=NaN (no 1e9 blowup); ok finite
-Backup integrity (v036_before_master_notebook),PASS,"16/16 SHA-256, extra=0, owner_ro=True, man_ro=True"
-Backup integrity (v037_before_audit_remediation),PASS,"7/7 SHA-256, extra=0, owner_ro=True, man_ro=True"
-Backup integrity (v038_before_separate_shap_plots),PASS,"3/3 SHA-256, extra=0, owner_ro=True, man_ro=True"
-Backup integrity (v039_before_full_audit_remediation),PASS,"3/3 SHA-256, extra=0, owner_ro=True, man_ro=True"
-Backup integrity (v040_before_v4_audit_remediation),PASS,"4/4 SHA-256, extra=0, owner_ro=True, man_ro=True"
-Backup integrity (v041_before_removing_adhoc_rme),PASS,"3/3 SHA-256, extra=0, owner_ro=True, man_ro=True"
-Backup integrity (v042_before_rme_archive_and_nb_move),PASS,"9/9 SHA-256, extra=0, owner_ro=True, man_ro=True"
-Backup integrity (v043_before_renal_microenvironment_module),PASS,"3/3 SHA-256, extra=0, owner_ro=True, man_ro=True"
-Backup integrity (v044_before_gse307588_design_fix),PASS,"4/4 SHA-256, extra=0, owner_ro=True, man_ro=True"
-Backup integrity (v045_before_xenium_counts_extension),PASS,"3/3 SHA-256, extra=0, owner_ro=True, man_ro=True"
-Backup integrity (v046_before_multiagent_audit_fixes),PASS,"6/6 SHA-256, extra=0, owner_ro=True, man_ro=True"
-Backup integrity (v047_before_master_v5_fixes),PASS,"18/18 SHA-256, extra=0, owner_ro=True, man_ro=True"
-Backup integrity (v048_before_comprehensive_enrichment),PASS,"5/5 SHA-256, extra=0, owner_ro=True, man_ro=True"
-Original 6 notebooks (notebooks/EDA/) unchanged vs v036,PASS,6/6 match
-Required DATA_FILES completeness,PASS,29/29 present
-Installed core packages match requirements lockfile,PASS,"checked=11, missing=[], mismatches=[]"
-KPMP clinical IDs unique & heuristic outcome scan,PASS,"n=973, dups=0, surv_hits=[] (substring scan only)"
-SomaScan Plasma 2024 vs 2022 zero overlap (explicit ZIP member),PASS,"member=somascan_combined_long.csv, overlap=0, 2024=174, 2022=121"
-Metabolon Plasma strict-positive check & zero overlap,PASS,bad_vals=0; overlap=0 (same KPMP programme != multicentre)
-BulkRNA overlap matrix reconciled with RP_v2,PASS,"Total_n=9, ∩RP_v2=9, dup_hits=7 (S1S2+Ti mapped to TI)"
-GSE215254 reference-genome discrepancy (ENSG vs GEO mouse text),NOT_VERIFIED,"100.0% ENSG IDs vs GEO ""aligned to a mouse reference""; requires author/RSEM config confirmation"
-GSE215254 0h vehicle-only verified,PASS,0h={'control'}
-GSE215254 published DESeq2 tie audit (zero NaNs),PASS,"{'D2_48hr_cisplatin': np.float64(21.04), 'D3_48hr_cisplatin': np.float64(25.28), 'D2_48hr_cadmium': np.float64(17.99), 'D3_48hr_cadmium': np.float64(25.0)}"
-PXD040812 PRIDE API v2 + 3-way sample join,PASS,"All3=36/36, PRIDE=PXD040812 (2023-05-12)"
-PXD040812 Ctrl vs TNFa-50 line-blocked + interaction (rank 4/4),PASS,5 ng/mL arm uncontrasted; k=2 asymmetry hKO1=65 vs hKO2=942; 48h opp-sign=459
-GSE347117 exact 20/20 GSM→Library→Count bijection verified,PASS,"Control=10, LPS=10, 0 dup Ensembl, exact non-neg ints"
-GSE139061 exact 48/48 match + centered age/sex-adjusted OLS DE,PASS,48/48 matched; cond=57.0; adj FDR<0.05=385; LFC rho vs unadj=0.9697
-GSE278562 no-iMac sensitivity arm executed (not standalone GSE236379),PASS,6/6 reused GSE252055 controls verified in series matrix; primary standalone bulk hypoxia GSE236379 not local
-MISEV2023 APOA1 raw unfiltered vs quantified + 0->NaN before median,PASS,"unfiltered_rows=1, nonzero_LFQ=0/12; sensitivity-only (no NTA/TEM/particle-to-protein)"
-All 20 full-feature Williams comparisons (true gene-agg refs),PASS,"3D raw=12/20; displayed w/ Pearson sens (non-independent, 4x ref reuse)"
-StratifiedGroupKFold zero participant leakage verified,PASS,overlap=0
-"All 4 cross-release transfers (PR-AUC, ECE & separation flag)",PASS,"n_sep=4/8, max_Cal_Slope_raw=61.11 (same KPMP programme)"
-Separate per-model SHAP + additivity + beeswarm/waterfall,PASS,max_add_err=1.33e-15
-STRING PPI raw channels retained & cache hashed,PASS,"nodes=14, channels_complete=True, primary={'textmining_or_other': 4, 'curated_database': 3, 'experimental': 3}, sha256=5d8731f035"
-KG v2 schema + EXACT attribute-level JSON↔GraphML round-trip,PASS,"nodes=52, edges=130, exact_roundtrip=True, bad_nt=0, bad_et=0"
-Retained JSONL log contains all required stages,PASS,"log=master_standalone_20261224_121128.jsonl, stages=['BENCHMARK_STAGE', 'BIOLOGY_STAGE', 'DE_STAGE', 'INIT', 'KPMP_QC', 'ML_SHAP', 'PROVENANCE']"
-DepMap Chronos CRISPR live download,NOT_VERIFIED,Blocked by portal anti-bot verification gate (not bypassed per policy)
-GSE307588 spatial analysis inside Master NB,NOT_VERIFIED,matrix_present=True (Counts_tsv_gz=25); full spatial analysis runs in companion Renal_Microenvironment NB
-PXD027142 exp2 tubuloid DE,NOT_VERIFIED,Quarantined per upstream audit/config pending author clarification on sample-column mapping
-PXD027142 orthogonal EV characterization (NTA/TEM/particle-to-protein),NOT_VERIFIED,Not present in local open-access PRIDE files
-Validated RME deconvolution (snRNA-seq ref),NOT_VERIFIED,No local whole-transcriptome KPMP snRNA-seq ref (.h5ad/.h5/.rds/.mtx); ad-hoc inline marker z-score removed
+ebayes_ttest edge-case unit test,PASS,"zero-var->NaN, inf->dropped, valid->finite"
+OSF-strict input manifest guard (0 non-OSF cohorts),PASS,17 locked entries; 0 forbidden cohorts
+Immutable backups (v036..v050) verified,PASS,15 snapshots SHA-256 & read-only checked
+All OSF DATA_FILES present on disk,PASS,17/17 present
+Core packages checked vs lockfile,PASS,"checked=10, mismatches=[], not_in_lock=[]"
+GSE215254 human ENSG IDs (resolving GEO mouse typo),PASS,"ENSG=100.0000%, ENSMUSG=0, GEO_assembly_v101=True, PMC9678317=GRCh38/Ensembl101"
+GSE215254 44-sample design & 0h vehicle-only,PASS,"{('0hr', 'control', '2D'): 4, ('0hr', 'control', '3D'): 4, ('48hr', 'cadmium', '2D'): 3, ('48hr', 'cadmium', '3D'): 3, ('48hr', 'cisplatin', '2D'): 3, ('48hr', 'cisplatin', '3D'): 3, ('48hr', 'control', '2D'): 3, ('48hr', 'control', '3D'): 3, ('4hr', 'cadmium', '2D'): 3, ('4hr', 'cadmium', '3D'): 3, ('4hr', 'cisplatin', '2D'): 3, ('4hr', 'cisplatin', '3D'): 3, ('4hr', 'control', '2D'): 3, ('4hr', 'control', '3D'): 3}"
+GSE215254 exact raw integer count recovery (44/44),PASS,"min_int_frac=1.000000, max_err=5.36e-09, SF_ratio_CV=1.01e-15"
+GSE215254 PyDESeq2 recovered raw matches published DESeq2,PASS,min_rho_BM20_nz=0.9997
+GSE215254 PyDESeq2 interaction & power audit executed,PASS,"48h_cisp=3, 48h_cd=12, dim:48hr=1999"
+GSE139061 48/48 match + age/sex OLS & unadj EB,PASS,"cond=57.0, adj_FDR05=385, unadj_FDR05=183"
+GSE347117 exact 20/20 bijection + PyDESeq2,PASS,"Control=10, LPS=10, HGNC_FDR05=6250"
+KPMP_RP_TI_off loaded & tie rate audited,PASS,"n=8646, FDR05=288, ties=490"
+KPMP_SomaUrine2023 source & QC verified (OSF gate resolved),PASS,"AKI=28, HRT=16, geneAgg=6011, FDR05=1652 (plasma excluded)"
+"OSF RQ1 (16 Williams comparisons, both LFC sources)",PASS,"pub_3D>2D=9/16, py_3D>2D=8/16 (no superiority test)"
+OSF RQ2 legacy NB6 delta_rho reproduction audit,PASS,"rho(legacy, fresh)=0.9676, same_dir=14/16, max|diff|=0.0227"
+PXD027142 Table S2 reproduced to machine precision,PASS,"col_err=2.79e-06, diff_err=3.07e-14, q05_hits=1, site_only_kept_by_Perseus=65"
+PXD027142 SLC22A6 (OAT1) matches Table S2 EV-OAT1 exactly,PASS,"raw_INT_pos=['EV_55', 'EV_57_58', 'OAT1_26', 'OAT1_27'], LFQ_pos=[]"
+OSF RQ3 exploratory PXD027142 Table S2 concordance,PASS,"FDR<0.05=2/8, max|rho|=0.0771"
+OSF KG v2 schema & EXACT JSON↔GraphML round-trip,PASS,"nodes=59, edges=159, exact_rt=True, non_OSF_nodes=0"
+PXD027142 exp1 replicate vs pooled status,NOT_VERIFIED,"Public PMC9284832/PRIDE lack SDRF, passage/donor metadata, and timestamps; EV_57_58 suggestive of pooling"
+PXD027142 exp1 excluded 4 samples identity,NOT_VERIFIED,"['EV_61', 'EV_CIPTEC', 'OAT1_32', 'OAT1_36'] absent from Table S2; require author confirmation"
+PXD027142 exp2 tubuloid DE (Tables S3-S5),NOT_VERIFIED,Quarantined: 9/11 lexicographic-vs-literal column mismatch
+PXD027142 TEM / raw NTA files / particle-to-protein,NOT_VERIFIED,Not available in open-access PRIDE archive
+GSE215254 raw SRA FASTQ re-alignment,NOT_VERIFIED,Raw integer counts mathematically recovered (44/44); PRJNA889436 FASTQs not re-aligned locally
+Retained JSONL log contains all required stages,PASS,"log=master_osf_20261226_120115.jsonl, stages=['GSE215254_DONE', 'INIT', 'OSF_REFS_DONE', 'OSF_RQ1_RQ2_DONE', 'OSF_RQ3_EV_DONE', 'PROVENANCE']"
