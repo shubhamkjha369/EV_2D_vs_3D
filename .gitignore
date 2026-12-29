@@ -86,10 +86,8 @@
 !notebooks/EDA/
 !notebooks/EDA/*.ipynb
 
-# Environment lockfile, changelog, and Knowledge Graph v2
+# Environment lockfile and Knowledge Graph v2
 !config/requirements_ev_analysis_lock.txt
-!logs/
-!logs/changelog.md
 !kg/
 !kg/nephro_ev_kg_v2_standalone.json
 !kg/nephro_ev_kg_v2_standalone.graphml
