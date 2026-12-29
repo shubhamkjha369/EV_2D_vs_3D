@@ -3,7 +3,7 @@ ebayes_ttest edge-case unit test,PASS,"zero-var->NaN (when pos<3 fallback; shrin
 OSF-strict input manifest guard (0 non-OSF cohorts),PASS,17 locked entries; 0 forbidden cohorts
 All OSF DATA_FILES present on disk,PASS,17/17 present
 Core packages checked vs lockfile,PASS,"checked=10, mismatches=[], not_in_lock=[]"
-GSE215254 human ENSG IDs (resolving GEO mouse typo),PASS,"ENSG=100.0000%, ENSMUSG=0, GEO_assembly_v101=True, PMC9678317=GRCh38/Ensembl101"
+GSE215254 human ENSG IDs (GRCh38/Ensembl v101),PASS,"ENSG=100.0000%, ENSMUSG=0, GEO_assembly_v101=True, PMC9678317=GRCh38/Ensembl101"
 GSE215254 44-sample design & 0h vehicle-only,PASS,"{('0hr', 'control', '2D'): 4, ('0hr', 'control', '3D'): 4, ('48hr', 'cadmium', '2D'): 3, ('48hr', 'cadmium', '3D'): 3, ('48hr', 'cisplatin', '2D'): 3, ('48hr', 'cisplatin', '3D'): 3, ('48hr', 'control', '2D'): 3, ('48hr', 'control', '3D'): 3, ('4hr', 'cadmium', '2D'): 3, ('4hr', 'cadmium', '3D'): 3, ('4hr', 'cisplatin', '2D'): 3, ('4hr', 'cisplatin', '3D'): 3, ('4hr', 'control', '2D'): 3, ('4hr', 'control', '3D'): 3}"
 GSE215254 exact raw integer count recovery (44/44),PASS,"min_int_frac=1.000000, max_err=5.36e-09, SF_ratio_CV=1.01e-15"
 GSE215254 PyDESeq2 recovered raw matches published DESeq2,PASS,min_rho_BM20_nz=0.9997
